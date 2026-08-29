@@ -1,3 +1,77 @@
+"""Core implementation of the Memory Lifecycle Framework."""
+
+from __future__ import annotations
+
+import math
+import uuid
+
+
+def cosine_similarity(a, b):
+    """Return cosine similarity for two dense numeric vectors."""
+    dot = sum(x * y for x, y in zip(a, b))
+    norm_a = math.sqrt(sum(x * x for x in a))
+    norm_b = math.sqrt(sum(y * y for y in b))
+    if norm_a == 0.0 or norm_b == 0.0:
+        return 0.0
+    return dot / (norm_a * norm_b)
+
+
+def get_embedding(content):
+    """Deterministic lightweight embedding stub for reproducible demos."""
+    seed = abs(hash(content))
+    return [((seed >> (i % 32)) & 1) * 2.0 - 1.0 for i in range(128)]
+
+
+def evaluate_logical_contradiction(a, b):
+    """Demo contradiction verifier; replace with a calibrated verifier in production."""
+    if "8080" in a and "9090" in b:
+        return 1.0
+    if "9090" in a and "8080" in b:
+        return 1.0
+    return 0.0
+
+
+def perform_semantic_clustering(memories, sigma_cluster):
+    """Group memories by exact content for the deterministic reference implementation."""
+    groups = {}
+    for memory in memories:
+        groups.setdefault(memory["content"], []).append(memory)
+    return list(groups.values())
+
+
+def compute_shannon_entropy(cluster):
+    counts = {}
+    total = 0
+    for memory in cluster:
+        for token in memory["content"].lower().split():
+            counts[token] = counts.get(token, 0) + 1
+            total += 1
+    if total == 0:
+        return 0.0
+    return -sum((count / total) * math.log2(count / total) for count in counts.values())
+
+
+def synthesize_with_llm(cluster):
+    """Reference synthesizer: selects the most frequent content in the cluster."""
+    counts = {}
+    for memory in cluster:
+        counts[memory["content"]] = counts.get(memory["content"], 0) + 1
+    return max(counts, key=counts.get)
+
+
+def evaluate_synthesis_faithfulness(synthesized_content, cluster):
+    source_contents = {memory["content"] for memory in cluster}
+    return 1.0 if synthesized_content in source_contents else 0.0
+
+
+def generate_unique_id():
+    return str(uuid.uuid4())
+
+
+def archive_to_cold_storage(_belief):
+    """Hook for durable archival; intentionally no-op in the reference package."""
+
+
 class MemoryLifecycleFramework:
     def __init__(self, lambda_0, gamma, theta_forget, theta_crystal, 
                  theta_doubt, theta_contra, sigma_retrieve, sigma_conflict,
@@ -5,12 +79,14 @@ class MemoryLifecycleFramework:
                  alpha=0.4, beta=0.3, delta=0.3, k_rec=5.0, k_ev=2.0,
                  r_max=5, theta_garbage=0.05, t_garbage=50,
                  eta_passive=0.001, theta_faithful=0.80, theta_entropy=1.5,
-                 theta_salience_floor=0.20):
+                 theta_salience_floor=0.20, kappa=10.0, mu_cal=0.50):
         # Additional GC, passive decay, and security params initialized
         self.eta_passive = eta_passive
         self.theta_faithful = theta_faithful
         self.theta_entropy = theta_entropy
         self.theta_salience_floor = theta_salience_floor
+        self.kappa = kappa
+        self.mu_cal = mu_cal
         self.M_E = []             # Episodic memory buffer
         self.B = []               # Belief base of durable beliefs
         self.lambda_0 = lambda_0
@@ -108,7 +184,8 @@ class MemoryLifecycleFramework:
         for b in self.B:
             if cosine_similarity(m_new["embedding"], b["embedding"]) >= self.sigma_conflict:
                 # Active logical verification
-                chi = evaluate_logical_contradiction(m_new["content"], b["content"])
+                chi_raw = evaluate_logical_contradiction(m_new["content"], b["content"])
+                chi = self.calibrate_verifier_score(chi_raw)
                 if chi >= self.theta_contra:
                     # Compute Evidence Weight based on contradictory episodes in M_E
                     conflicting_episodes = [m for m in self.M_E if cosine_similarity(m["embedding"], b["embedding"]) >= self.sigma_conflict and evaluate_logical_contradiction(m["content"], b["content"]) >= self.theta_contra]
@@ -121,21 +198,25 @@ class MemoryLifecycleFramework:
     def periodic_consolidation(self, current_time):
         clusters = perform_semantic_clustering(self.M_E, self.sigma_cluster)
         for cluster in clusters:
-            psi = compute_crystallization_score(cluster)
+            psi = self.compute_crystallization_score(cluster)
             if psi >= self.theta_crystal:
                 contradicted_belief = self.find_contradicted_belief(cluster)
                 if contradicted_belief:
                     if contradicted_belief["confidence"] < self.theta_doubt:
-                        # Re-crystallization
-                        self.B.remove(contradicted_belief)
                         b_new = self.crystallize_cluster(cluster, psi, current_time)
-                        self.B.append(b_new)
-                        self.M_E = [m for m in self.M_E if m not in cluster]
+                        if b_new is not None:
+                            self.B.remove(contradicted_belief)
+                            self.B.append(b_new)
+                            self.M_E = [m for m in self.M_E if m not in cluster]
                 else:
                     # Standard Crystallization
                     b_new = self.crystallize_cluster(cluster, psi, current_time)
-                    self.B.append(b_new)
-                    self.M_E = [m for m in self.M_E if m not in cluster]
+                    if b_new is not None:
+                        self.B.append(b_new)
+                        self.M_E = [m for m in self.M_E if m not in cluster]
+
+    def calibrate_verifier_score(self, chi_raw):
+        return 1.0 / (1.0 + math.exp(-self.kappa * (chi_raw - self.mu_cal)))
 
     def apply_passive_decay(self, current_time):
         # Passively decay beliefs not updated in the current step
@@ -183,7 +264,14 @@ class MemoryLifecycleFramework:
         rec_term = len(cluster) / (len(cluster) + self.k_rec)
         avg_salience = sum(m["salience"] for m in cluster) / len(cluster)
         # Handle singleton coherence division-by-zero boundary case
-        coherence = 1.0 if len(cluster) <= 1 else compute_semantic_coherence(cluster)
+        if len(cluster) <= 1:
+            coherence = 1.0
+        else:
+            dot_products = []
+            for i in range(len(cluster)):
+                for j in range(i + 1, len(cluster)):
+                    dot_products.append(cosine_similarity(cluster[i]["embedding"], cluster[j]["embedding"]))
+            coherence = sum(dot_products) / len(dot_products) if dot_products else 1.0
         return self.alpha * rec_term + self.beta * avg_salience + self.delta * coherence
 
     def garbage_collection_sweep(self, current_time):

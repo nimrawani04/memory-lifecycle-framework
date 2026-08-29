@@ -173,7 +173,7 @@ class MLFSimulation:
                             b_new = DurableBelief(content_key, new_conf, t, cluster, embedding)
                             self.B.append(b_new)
                             self.M_E = [m for m in self.M_E if m not in cluster]
-                            print(f"  ✨ [Re-crystallization] t={t:02d} | Retired stale belief '{stale_belief.content}' -> Crystallized new belief '{b_new.content}' with confidence {b_new.confidence:.3f}")
+                            print(f"  [Re-crystallization] t={t:02d} | Retired stale belief '{stale_belief.content}' -> Crystallized new belief '{b_new.content}' with confidence {b_new.confidence:.3f}")
                         else:
                             print(f"  [Info] t={t:02d} | Stale belief '{stale_belief.content}' confidence ({stale_belief.confidence:.3f}) is above doubt threshold ({self.params['theta_doubt']:.3f}). Delayed re-crystallization.")
                     else:
@@ -186,20 +186,20 @@ class MLFSimulation:
                         if existing_exact_belief:
                             existing_exact_belief.confidence = max(existing_exact_belief.confidence, math.tanh(self.params["eta"] * psi))
                             self.M_E = [m for m in self.M_E if m not in cluster]
-                            print(f"  💎 [Consolidation/Reinforcement] t={t:02d} | Reinforced existing belief '{existing_exact_belief.content}' confidence to {existing_exact_belief.confidence:.3f}")
+                            print(f"  [Consolidation/Reinforcement] t={t:02d} | Reinforced existing belief '{existing_exact_belief.content}' confidence to {existing_exact_belief.confidence:.3f}")
                         else:
                             new_conf = math.tanh(self.params["eta"] * psi)
                             b_new = DurableBelief(content_key, new_conf, t, cluster, embedding)
                             self.B.append(b_new)
                             self.M_E = [m for m in self.M_E if m not in cluster]
-                            print(f"  💎 [Crystallization] t={t:02d} | Consolidated episodes into new belief: '{b_new.content}' with initial confidence {b_new.confidence:.3f}")
+                            print(f"  [Crystallization] t={t:02d} | Consolidated episodes into new belief: '{b_new.content}' with initial confidence {b_new.confidence:.3f}")
 
         # 5. Dynamic Parameter Tuning
         metadata = self.get_system_metadata()
         proposed_params, guard_triggered = self.tuner.tune(metadata, self.params)
         
         if guard_triggered:
-            print(f"  🛡️ [Stability Guard Triggered] t={t:02d} | Auto-tuner proposed unsafe doubt threshold ({proposed_params['theta_doubt']:.3f}) for crystal threshold ({proposed_params['theta_crystal']:.3f}). Re-constrained to preserve cognitive safety.")
+            print(f"  [Stability Guard Triggered] t={t:02d} | Auto-tuner proposed unsafe doubt threshold ({proposed_params['theta_doubt']:.3f}) for crystal threshold ({proposed_params['theta_crystal']:.3f}). Re-constrained to preserve cognitive safety.")
         
         self.params = proposed_params
 
@@ -251,5 +251,7 @@ if __name__ == "__main__":
         print(f"Step {t:02d} | M_E Size: {step_log['M_E_size']:02d} | Beliefs: [{b_info}]")
         print(f"        | Tuning -> lambda_0: {params['lambda_0']:.3f} | eta_skeptic: {params['eta_skeptic']:.3f} | theta_doubt: {params['theta_doubt']:.3f} | theta_crystal: {params['theta_crystal']:.3f}")
         if step_log["guard_triggered"]:
-            print(f"        | 🛡️  [Guard Status]: STABILITY FILTER TRIGGERED AT THIS TIME STEP")
+            print(f"        | [Guard Status]: STABILITY FILTER TRIGGERED AT THIS TIME STEP")
         print("-" * 110)
+
+
