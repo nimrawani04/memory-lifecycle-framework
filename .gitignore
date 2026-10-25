@@ -1,0 +1,8 @@
+# LaTeX build outputs
+*.aux
+*.log
+*.out
+*.synctex.gz
+main.pdf
+*.bbl
+*.blg
