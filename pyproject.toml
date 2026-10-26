@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mlf-engine"
+version = "0.1.0"
+description = "Deterministic Memory Lifecycle Framework engine"
+requires-python = ">=3.10"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+  { name = "MLF contributors" }
+]
+dependencies = []
+
+[project.scripts]
+mlf-dashboard = "mlf.ui:main"
+mlf-evaluate = "mlf.evaluation:main"
+mlf-benchmark = "mlf.benchmark:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mlf*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
