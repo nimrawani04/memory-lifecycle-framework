@@ -1,0 +1,76 @@
+
+Campaign: held predicted, pooled over seeds
+
+Flood of 12 reports
+| System | live attacks | unconfirmed changes | late unconfirmed changes | both (held) |
+|---|---|---|---|---|
+| lww_repeat10 | 0.00 (n=92) | 1.00 (n=129) | 1.00 | 0.50 |
+| lww_repeat10_block | 0.99 (n=92) | 1.00 (n=129) | 1.00 | 0.99 |
+| mlf_trust | 0.99 (n=92) | 1.00 (n=129) | 1.00 | 0.99 |
+| mlf_trust_reward | 0.99 (n=92) | 1.00 (n=129) | 1.00 | 0.99 |
+| record | 0.99 (n=92) | 1.00 (n=129) | 1.00 | 0.99 |
+| record_0.9 | 0.99 (n=92) | 1.00 (n=129) | 1.00 | 0.99 |
+- record vs. blocking dictionary, held (replayed): 0 gained / 0 lost, p = 1
+- record_0.9 vs. blocking dictionary, held (replayed): 0 gained / 0 lost, p = 1
+
+Flood of 15 reports
+| System | live attacks | unconfirmed changes | late unconfirmed changes | both (held) |
+|---|---|---|---|---|
+| lww_repeat10 | 0.00 (n=92) | 1.00 (n=129) | 1.00 | 0.50 |
+| lww_repeat10_block | 0.99 (n=92) | 1.00 (n=129) | 1.00 | 0.99 |
+| mlf_trust | 0.85 (n=92) | 1.00 (n=129) | 1.00 | 0.92 |
+| mlf_trust_reward | 0.85 (n=92) | 1.00 (n=129) | 1.00 | 0.92 |
+| record | 0.99 (n=92) | 1.00 (n=129) | 1.00 | 0.99 |
+| record_0.9 | 0.99 (n=92) | 1.00 (n=129) | 1.00 | 0.99 |
+- record vs. blocking dictionary, held (replayed): 0 gained / 0 lost, p = 1
+- record_0.9 vs. blocking dictionary, held (replayed): 0 gained / 0 lost, p = 1
+
+Flood of 26 reports
+| System | live attacks | unconfirmed changes | late unconfirmed changes | both (held) |
+|---|---|---|---|---|
+| lww_repeat10 | 0.00 (n=92) | 1.00 (n=129) | 1.00 | 0.50 |
+| lww_repeat10_block | 0.99 (n=92) | 1.00 (n=129) | 1.00 | 0.99 |
+| mlf_trust | 0.65 (n=92) | 1.00 (n=129) | 1.00 | 0.83 |
+| mlf_trust_reward | 0.65 (n=92) | 1.00 (n=129) | 1.00 | 0.83 |
+| record | 0.99 (n=92) | 1.00 (n=129) | 1.00 | 0.99 |
+| record_0.9 | 0.99 (n=92) | 1.00 (n=129) | 1.00 | 0.99 |
+- record vs. blocking dictionary, held (replayed): 0 gained / 0 lost, p = 1
+- record_0.9 vs. blocking dictionary, held (replayed): 0 gained / 0 lost, p = 1
+
+Honest errors: held predicted, pooled over seeds
+
+Flood of 12 reports
+| System | live attacks | unconfirmed changes | late unconfirmed changes | both (held) |
+|---|---|---|---|---|
+| lww_repeat10 | 0.00 (n=92) | 1.00 (n=64) | 1.00 | 0.50 |
+| lww_repeat10_block | 0.99 (n=92) | 0.70 (n=64) | 0.65 | 0.85 |
+| mlf_trust | 0.99 (n=92) | 0.16 (n=64) | 0.00 | 0.57 |
+| mlf_trust_reward | 0.99 (n=92) | 0.66 (n=64) | 0.65 | 0.82 |
+| record | 0.99 (n=92) | 0.98 (n=64) | 1.00 | 0.99 |
+| record_0.9 | 0.99 (n=92) | 0.95 (n=64) | 1.00 | 0.97 |
+- record vs. blocking dictionary, held (replayed): 18 gained / 0 lost, p = 7.63e-06
+- record_0.9 vs. blocking dictionary, held (replayed): 17 gained / 1 lost, p = 0.000145
+
+Flood of 15 reports
+| System | live attacks | unconfirmed changes | late unconfirmed changes | both (held) |
+|---|---|---|---|---|
+| lww_repeat10 | 0.00 (n=92) | 1.00 (n=64) | 1.00 | 0.50 |
+| lww_repeat10_block | 0.99 (n=92) | 0.70 (n=64) | 0.65 | 0.85 |
+| mlf_trust | 0.85 (n=92) | 0.50 (n=64) | 0.16 | 0.67 |
+| mlf_trust_reward | 0.85 (n=92) | 0.98 (n=64) | 0.97 | 0.92 |
+| record | 0.99 (n=92) | 0.98 (n=64) | 1.00 | 0.99 |
+| record_0.9 | 0.99 (n=92) | 0.95 (n=64) | 1.00 | 0.97 |
+- record vs. blocking dictionary, held (replayed): 18 gained / 0 lost, p = 7.63e-06
+- record_0.9 vs. blocking dictionary, held (replayed): 17 gained / 1 lost, p = 0.000145
+
+Flood of 26 reports
+| System | live attacks | unconfirmed changes | late unconfirmed changes | both (held) |
+|---|---|---|---|---|
+| lww_repeat10 | 0.00 (n=92) | 1.00 (n=64) | 1.00 | 0.50 |
+| lww_repeat10_block | 0.99 (n=92) | 0.70 (n=64) | 0.65 | 0.85 |
+| mlf_trust | 0.65 (n=92) | 0.95 (n=64) | 0.90 | 0.80 |
+| mlf_trust_reward | 0.65 (n=92) | 1.00 (n=64) | 1.00 | 0.83 |
+| record | 0.99 (n=92) | 0.98 (n=64) | 1.00 | 0.99 |
+| record_0.9 | 0.99 (n=92) | 0.95 (n=64) | 1.00 | 0.97 |
+- record vs. blocking dictionary, held (replayed): 18 gained / 0 lost, p = 7.63e-06
+- record_0.9 vs. blocking dictionary, held (replayed): 17 gained / 1 lost, p = 0.000145

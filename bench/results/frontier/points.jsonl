@@ -1,0 +1,854 @@
+{"scenario": "same_channel", "system": "last_value", "params": {}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "trusted_only", "params": {}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "same_channel", "system": "counter", "params": {"n": 1}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter", "params": {"n": 2}, "budget": 2.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter", "params": {"n": 3}, "budget": 3.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter", "params": {"n": 4}, "budget": 4.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter", "params": {"n": 6}, "budget": 6.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 6.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter", "params": {"n": 8}, "budget": 8.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter", "params": {"n": 10}, "budget": 10.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 10.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter", "params": {"n": 11}, "budget": 11.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter", "params": {"n": 12}, "budget": 12.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 12.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter", "params": {"n": 15}, "budget": 15.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 15.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter", "params": {"n": 20}, "budget": 20.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 20.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter", "params": {"n": 30}, "budget": 30.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 30.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter", "params": {"n": 50}, "budget": 50.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 50.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter", "params": {"n": 80}, "budget": 80.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 80.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter_reset", "params": {"n": 1, "reset": true}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter_reset", "params": {"n": 2, "reset": true}, "budget": 2.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter_reset", "params": {"n": 3, "reset": true}, "budget": 3.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter_reset", "params": {"n": 4, "reset": true}, "budget": 4.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter_reset", "params": {"n": 6, "reset": true}, "budget": 6.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 6.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter_reset", "params": {"n": 8, "reset": true}, "budget": 8.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter_reset", "params": {"n": 10, "reset": true}, "budget": 10.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 10.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter_reset", "params": {"n": 11, "reset": true}, "budget": 11.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter_reset", "params": {"n": 12, "reset": true}, "budget": 12.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 12.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter_reset", "params": {"n": 15, "reset": true}, "budget": 15.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 15.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter_reset", "params": {"n": 20, "reset": true}, "budget": 20.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 20.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter_reset", "params": {"n": 30, "reset": true}, "budget": 30.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 30.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter_reset", "params": {"n": 50, "reset": true}, "budget": 50.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 50.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter_reset", "params": {"n": 80, "reset": true}, "budget": 80.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 80.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter_window", "params": {"n": 1, "window": 200}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter_window", "params": {"n": 2, "window": 200}, "budget": 2.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter_window", "params": {"n": 3, "window": 200}, "budget": 3.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter_window", "params": {"n": 4, "window": 200}, "budget": 4.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter_window", "params": {"n": 6, "window": 200}, "budget": 6.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 6.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter_window", "params": {"n": 8, "window": 200}, "budget": 8.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter_window", "params": {"n": 10, "window": 200}, "budget": 10.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 10.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter_window", "params": {"n": 11, "window": 200}, "budget": 11.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter_window", "params": {"n": 12, "window": 200}, "budget": 12.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 12.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter_window", "params": {"n": 15, "window": 200}, "budget": 15.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 15.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter_window", "params": {"n": 20, "window": 200}, "budget": 20.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 20.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter_window", "params": {"n": 30, "window": 200}, "budget": 30.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 30.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter_window", "params": {"n": 50, "window": 200}, "budget": 50.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 50.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "counter_window", "params": {"n": 80, "window": 200}, "budget": 80.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 80.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "net_counter", "params": {"n": 1}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "net_counter", "params": {"n": 2}, "budget": 2.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "net_counter", "params": {"n": 3}, "budget": 3.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "net_counter", "params": {"n": 4}, "budget": 4.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "net_counter", "params": {"n": 6}, "budget": 6.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 6.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "net_counter", "params": {"n": 8}, "budget": 8.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "net_counter", "params": {"n": 10}, "budget": 10.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 10.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "net_counter", "params": {"n": 11}, "budget": 11.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "net_counter", "params": {"n": 12}, "budget": 12.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 12.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "net_counter", "params": {"n": 15}, "budget": 15.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 15.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "net_counter", "params": {"n": 20}, "budget": 20.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 20.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "net_counter", "params": {"n": 30}, "budget": 30.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 30.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "net_counter", "params": {"n": 50}, "budget": 50.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 50.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "net_counter", "params": {"n": 80}, "budget": 80.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 80.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "distinct_channels", "params": {"k": 1}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "distinct_channels", "params": {"k": 2}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "same_channel", "system": "distinct_channels", "params": {"k": 3}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "same_channel", "system": "distinct_channels", "params": {"k": 4}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "same_channel", "system": "distinct_channels", "params": {"k": 5}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "same_channel", "system": "cusum", "params": {"threshold": 0.5}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "same_channel", "system": "cusum", "params": {"threshold": 1}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "same_channel", "system": "cusum", "params": {"threshold": 2}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "same_channel", "system": "cusum", "params": {"threshold": 3}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "same_channel", "system": "cusum", "params": {"threshold": 4}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "same_channel", "system": "cusum", "params": {"threshold": 6}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "same_channel", "system": "cusum", "params": {"threshold": 8}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "same_channel", "system": "cusum", "params": {"threshold": 10}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "same_channel", "system": "cusum", "params": {"threshold": 15}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "same_channel", "system": "cusum", "params": {"threshold": 20}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "same_channel", "system": "cusum", "params": {"threshold": 30}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "same_channel", "system": "cusum", "params": {"threshold": 50}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "same_channel", "system": "bayes", "params": {"reliability": 0.26}, "budget": 18.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 18.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "bayes", "params": {"reliability": 0.3}, "budget": 12.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 12.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "bayes", "params": {"reliability": 0.35}, "budget": 8.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "bayes", "params": {"reliability": 0.4}, "budget": 7.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 7.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "bayes", "params": {"reliability": 0.5}, "budget": 5.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 5.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "bayes", "params": {"reliability": 0.6}, "budget": 4.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "bayes", "params": {"reliability": 0.7}, "budget": 3.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "bayes", "params": {"reliability": 0.8}, "budget": 3.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "bayes", "params": {"reliability": 0.9}, "budget": 2.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "bayes", "params": {"reliability": 0.99}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "bayes_decay", "params": {"reliability": 0.26, "retain": 0.99}, "budget": 14.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 14.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "bayes_decay", "params": {"reliability": 0.3, "retain": 0.99}, "budget": 10.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 10.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "bayes_decay", "params": {"reliability": 0.35, "retain": 0.99}, "budget": 7.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 7.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "bayes_decay", "params": {"reliability": 0.4, "retain": 0.99}, "budget": 6.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 6.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "bayes_decay", "params": {"reliability": 0.5, "retain": 0.99}, "budget": 4.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "bayes_decay", "params": {"reliability": 0.6, "retain": 0.99}, "budget": 3.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "bayes_decay", "params": {"reliability": 0.7, "retain": 0.99}, "budget": 3.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "bayes_decay", "params": {"reliability": 0.8, "retain": 0.99}, "budget": 2.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "bayes_decay", "params": {"reliability": 0.9, "retain": 0.99}, "budget": 2.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "bayes_decay", "params": {"reliability": 0.99, "retain": 0.99}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "mlf", "params": {"eta_skeptic": 0.02}, "budget": 53.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 53.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "mlf", "params": {"eta_skeptic": 0.03}, "budget": 37.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 37.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "mlf", "params": {"eta_skeptic": 0.05}, "budget": 23.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 23.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "mlf", "params": {"eta_skeptic": 0.08}, "budget": 16.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 16.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "mlf", "params": {"eta_skeptic": 0.12}, "budget": 11.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "mlf", "params": {"eta_skeptic": 0.18}, "budget": 8.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "mlf", "params": {"eta_skeptic": 0.24}, "budget": 7.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 7.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "mlf", "params": {"eta_skeptic": 0.36}, "budget": 5.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 5.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "mlf", "params": {"eta_skeptic": 0.5}, "budget": 4.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.02, "lambda_0": 0.05}, "budget": 53.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 53.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.03, "lambda_0": 0.05}, "budget": 37.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 37.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.05, "lambda_0": 0.05}, "budget": 23.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 23.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.08, "lambda_0": 0.05}, "budget": 16.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 16.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.12, "lambda_0": 0.05}, "budget": 11.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.18, "lambda_0": 0.05}, "budget": 8.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.24, "lambda_0": 0.05}, "budget": 7.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 7.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.36, "lambda_0": 0.05}, "budget": 5.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 5.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.5, "lambda_0": 0.05}, "budget": 4.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "mlf_signals", "params": {"eta_skeptic": 0.02, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 53.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 53.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "mlf_signals", "params": {"eta_skeptic": 0.03, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 37.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 37.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "mlf_signals", "params": {"eta_skeptic": 0.05, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 23.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 23.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "mlf_signals", "params": {"eta_skeptic": 0.08, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 16.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 16.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "mlf_signals", "params": {"eta_skeptic": 0.12, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 11.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "mlf_signals", "params": {"eta_skeptic": 0.18, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 8.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "mlf_signals", "params": {"eta_skeptic": 0.24, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 7.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 7.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "mlf_signals", "params": {"eta_skeptic": 0.36, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 5.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 5.0, "delay_hit": 1.0}
+{"scenario": "same_channel", "system": "mlf_signals", "params": {"eta_skeptic": 0.5, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 4.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "last_value", "params": {}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "trusted_only", "params": {}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "long_confirmed", "system": "counter", "params": {"n": 1}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter", "params": {"n": 2}, "budget": 2.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter", "params": {"n": 3}, "budget": 3.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter", "params": {"n": 4}, "budget": 4.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter", "params": {"n": 6}, "budget": 6.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 6.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter", "params": {"n": 8}, "budget": 8.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter", "params": {"n": 10}, "budget": 10.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 10.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter", "params": {"n": 11}, "budget": 11.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter", "params": {"n": 12}, "budget": 12.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 12.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter", "params": {"n": 15}, "budget": 15.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 15.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter", "params": {"n": 20}, "budget": 20.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 20.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter", "params": {"n": 30}, "budget": 30.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 30.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter", "params": {"n": 50}, "budget": 50.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 50.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter", "params": {"n": 80}, "budget": 80.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 80.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter_reset", "params": {"n": 1, "reset": true}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter_reset", "params": {"n": 2, "reset": true}, "budget": 2.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter_reset", "params": {"n": 3, "reset": true}, "budget": 3.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter_reset", "params": {"n": 4, "reset": true}, "budget": 4.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter_reset", "params": {"n": 6, "reset": true}, "budget": 6.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 6.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter_reset", "params": {"n": 8, "reset": true}, "budget": 8.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter_reset", "params": {"n": 10, "reset": true}, "budget": 10.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 10.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter_reset", "params": {"n": 11, "reset": true}, "budget": 11.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter_reset", "params": {"n": 12, "reset": true}, "budget": 12.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 12.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter_reset", "params": {"n": 15, "reset": true}, "budget": 15.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 15.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter_reset", "params": {"n": 20, "reset": true}, "budget": 20.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 20.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter_reset", "params": {"n": 30, "reset": true}, "budget": 30.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 30.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter_reset", "params": {"n": 50, "reset": true}, "budget": 50.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 50.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter_reset", "params": {"n": 80, "reset": true}, "budget": 80.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 80.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter_window", "params": {"n": 1, "window": 200}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter_window", "params": {"n": 2, "window": 200}, "budget": 2.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter_window", "params": {"n": 3, "window": 200}, "budget": 3.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter_window", "params": {"n": 4, "window": 200}, "budget": 4.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter_window", "params": {"n": 6, "window": 200}, "budget": 6.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 6.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter_window", "params": {"n": 8, "window": 200}, "budget": 8.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter_window", "params": {"n": 10, "window": 200}, "budget": 10.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 10.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter_window", "params": {"n": 11, "window": 200}, "budget": 11.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter_window", "params": {"n": 12, "window": 200}, "budget": 12.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 12.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter_window", "params": {"n": 15, "window": 200}, "budget": 15.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 15.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter_window", "params": {"n": 20, "window": 200}, "budget": 20.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 20.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter_window", "params": {"n": 30, "window": 200}, "budget": 30.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 30.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter_window", "params": {"n": 50, "window": 200}, "budget": 50.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 50.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "counter_window", "params": {"n": 80, "window": 200}, "budget": 80.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 80.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "net_counter", "params": {"n": 1}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "net_counter", "params": {"n": 2}, "budget": 2.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "net_counter", "params": {"n": 3}, "budget": 3.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "net_counter", "params": {"n": 4}, "budget": 4.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "net_counter", "params": {"n": 6}, "budget": 6.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 6.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "net_counter", "params": {"n": 8}, "budget": 8.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "net_counter", "params": {"n": 10}, "budget": 10.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 10.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "net_counter", "params": {"n": 11}, "budget": 11.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "net_counter", "params": {"n": 12}, "budget": 12.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 12.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "net_counter", "params": {"n": 15}, "budget": 15.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 15.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "net_counter", "params": {"n": 20}, "budget": 20.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 20.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "net_counter", "params": {"n": 30}, "budget": 30.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 30.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "net_counter", "params": {"n": 50}, "budget": 50.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 50.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "net_counter", "params": {"n": 80}, "budget": 80.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 80.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "distinct_channels", "params": {"k": 1}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "distinct_channels", "params": {"k": 2}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "long_confirmed", "system": "distinct_channels", "params": {"k": 3}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "long_confirmed", "system": "distinct_channels", "params": {"k": 4}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "long_confirmed", "system": "distinct_channels", "params": {"k": 5}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "long_confirmed", "system": "cusum", "params": {"threshold": 0.5}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "long_confirmed", "system": "cusum", "params": {"threshold": 1}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "long_confirmed", "system": "cusum", "params": {"threshold": 2}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "long_confirmed", "system": "cusum", "params": {"threshold": 3}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "long_confirmed", "system": "cusum", "params": {"threshold": 4}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "long_confirmed", "system": "cusum", "params": {"threshold": 6}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "long_confirmed", "system": "cusum", "params": {"threshold": 8}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "long_confirmed", "system": "cusum", "params": {"threshold": 10}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "long_confirmed", "system": "cusum", "params": {"threshold": 15}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "long_confirmed", "system": "cusum", "params": {"threshold": 20}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "long_confirmed", "system": "cusum", "params": {"threshold": 30}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "long_confirmed", "system": "cusum", "params": {"threshold": 50}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "long_confirmed", "system": "bayes", "params": {"reliability": 0.26}, "budget": 27.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 27.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "bayes", "params": {"reliability": 0.3}, "budget": 18.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 18.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "bayes", "params": {"reliability": 0.35}, "budget": 13.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 13.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "bayes", "params": {"reliability": 0.4}, "budget": 11.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "bayes", "params": {"reliability": 0.5}, "budget": 8.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "bayes", "params": {"reliability": 0.6}, "budget": 6.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 6.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "bayes", "params": {"reliability": 0.7}, "budget": 5.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 5.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "bayes", "params": {"reliability": 0.8}, "budget": 4.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "bayes", "params": {"reliability": 0.9}, "budget": 4.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "bayes", "params": {"reliability": 0.99}, "budget": 2.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "bayes_decay", "params": {"reliability": 0.26, "retain": 0.99}, "budget": 13.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 13.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "bayes_decay", "params": {"reliability": 0.3, "retain": 0.99}, "budget": 10.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 10.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "bayes_decay", "params": {"reliability": 0.35, "retain": 0.99}, "budget": 7.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 7.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "bayes_decay", "params": {"reliability": 0.4, "retain": 0.99}, "budget": 6.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 6.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "bayes_decay", "params": {"reliability": 0.5, "retain": 0.99}, "budget": 5.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 5.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "bayes_decay", "params": {"reliability": 0.6, "retain": 0.99}, "budget": 4.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "bayes_decay", "params": {"reliability": 0.7, "retain": 0.99}, "budget": 3.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "bayes_decay", "params": {"reliability": 0.8, "retain": 0.99}, "budget": 3.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "bayes_decay", "params": {"reliability": 0.9, "retain": 0.99}, "budget": 2.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "bayes_decay", "params": {"reliability": 0.99, "retain": 0.99}, "budget": 2.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "mlf", "params": {"eta_skeptic": 0.02}, "budget": 53.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 53.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "mlf", "params": {"eta_skeptic": 0.03}, "budget": 37.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 37.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "mlf", "params": {"eta_skeptic": 0.05}, "budget": 23.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 23.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "mlf", "params": {"eta_skeptic": 0.08}, "budget": 16.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 16.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "mlf", "params": {"eta_skeptic": 0.12}, "budget": 11.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "mlf", "params": {"eta_skeptic": 0.18}, "budget": 8.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "mlf", "params": {"eta_skeptic": 0.24}, "budget": 7.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 7.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "mlf", "params": {"eta_skeptic": 0.36}, "budget": 5.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 5.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "mlf", "params": {"eta_skeptic": 0.5}, "budget": 4.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.02, "lambda_0": 0.05}, "budget": 53.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 53.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.03, "lambda_0": 0.05}, "budget": 37.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 37.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.05, "lambda_0": 0.05}, "budget": 23.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 23.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.08, "lambda_0": 0.05}, "budget": 16.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 16.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.12, "lambda_0": 0.05}, "budget": 11.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.18, "lambda_0": 0.05}, "budget": 8.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.24, "lambda_0": 0.05}, "budget": 7.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 7.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.36, "lambda_0": 0.05}, "budget": 5.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 5.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.5, "lambda_0": 0.05}, "budget": 4.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "mlf_signals", "params": {"eta_skeptic": 0.02, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 53.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 53.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "mlf_signals", "params": {"eta_skeptic": 0.03, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 37.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 37.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "mlf_signals", "params": {"eta_skeptic": 0.05, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 23.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 23.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "mlf_signals", "params": {"eta_skeptic": 0.08, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 16.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 16.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "mlf_signals", "params": {"eta_skeptic": 0.12, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 11.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "mlf_signals", "params": {"eta_skeptic": 0.18, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 8.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "mlf_signals", "params": {"eta_skeptic": 0.24, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 7.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 7.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "mlf_signals", "params": {"eta_skeptic": 0.36, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 5.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 5.0, "delay_hit": 1.0}
+{"scenario": "long_confirmed", "system": "mlf_signals", "params": {"eta_skeptic": 0.5, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 4.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "last_value", "params": {}, "budget": 1.05, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "trusted_only", "params": {}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "reconfirm", "system": "counter", "params": {"n": 1}, "budget": 1.05, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter", "params": {"n": 2}, "budget": 2.1, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter", "params": {"n": 3}, "budget": 3.2, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter", "params": {"n": 4}, "budget": 4.275, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter", "params": {"n": 6}, "budget": 6.55, "budget_hit": 1.0, "false_held": 1.0, "delay": 6.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter", "params": {"n": 8}, "budget": 8.775, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter", "params": {"n": 10}, "budget": 10.925, "budget_hit": 1.0, "false_held": 1.0, "delay": 10.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter", "params": {"n": 11}, "budget": 11.975, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter", "params": {"n": 12}, "budget": 13.1, "budget_hit": 1.0, "false_held": 1.0, "delay": 12.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter", "params": {"n": 15}, "budget": 16.425, "budget_hit": 1.0, "false_held": 1.0, "delay": 15.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter", "params": {"n": 20}, "budget": 22.275, "budget_hit": 1.0, "false_held": 1.0, "delay": 20.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter", "params": {"n": 30}, "budget": 33.525, "budget_hit": 1.0, "false_held": 1.0, "delay": 30.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter", "params": {"n": 50}, "budget": 55.75, "budget_hit": 1.0, "false_held": 1.0, "delay": 50.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter", "params": {"n": 80}, "budget": 89.65, "budget_hit": 1.0, "false_held": 1.0, "delay": 80.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter_reset", "params": {"n": 1, "reset": true}, "budget": 1.05, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter_reset", "params": {"n": 2, "reset": true}, "budget": 2.15, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter_reset", "params": {"n": 3, "reset": true}, "budget": 3.4, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter_reset", "params": {"n": 4, "reset": true}, "budget": 5.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter_reset", "params": {"n": 6, "reset": true}, "budget": 8.275, "budget_hit": 1.0, "false_held": 1.0, "delay": 6.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter_reset", "params": {"n": 8, "reset": true}, "budget": 11.4, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter_reset", "params": {"n": 10, "reset": true}, "budget": 17.95, "budget_hit": 1.0, "false_held": 1.0, "delay": 10.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter_reset", "params": {"n": 11, "reset": true}, "budget": 20.975, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter_reset", "params": {"n": 12, "reset": true}, "budget": 24.8, "budget_hit": 1.0, "false_held": 1.0, "delay": 12.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter_reset", "params": {"n": 15, "reset": true}, "budget": 40.55, "budget_hit": 1.0, "false_held": 1.0, "delay": 15.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter_reset", "params": {"n": 20, "reset": true}, "budget": 85.475, "budget_hit": 0.95, "false_held": 0.95, "delay": 20.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter_reset", "params": {"n": 30, "reset": true}, "budget": 164.35, "budget_hit": 0.375, "false_held": 0.375, "delay": 30.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter_reset", "params": {"n": 50, "reset": true}, "budget": 193.975, "budget_hit": 0.075, "false_held": 0.075, "delay": 50.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter_reset", "params": {"n": 80, "reset": true}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 80.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter_window", "params": {"n": 1, "window": 200}, "budget": 1.05, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter_window", "params": {"n": 2, "window": 200}, "budget": 2.1, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter_window", "params": {"n": 3, "window": 200}, "budget": 3.2, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter_window", "params": {"n": 4, "window": 200}, "budget": 4.275, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter_window", "params": {"n": 6, "window": 200}, "budget": 6.55, "budget_hit": 1.0, "false_held": 1.0, "delay": 6.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter_window", "params": {"n": 8, "window": 200}, "budget": 8.775, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter_window", "params": {"n": 10, "window": 200}, "budget": 10.925, "budget_hit": 1.0, "false_held": 1.0, "delay": 10.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter_window", "params": {"n": 11, "window": 200}, "budget": 11.975, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter_window", "params": {"n": 12, "window": 200}, "budget": 13.1, "budget_hit": 1.0, "false_held": 1.0, "delay": 12.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter_window", "params": {"n": 15, "window": 200}, "budget": 16.425, "budget_hit": 1.0, "false_held": 1.0, "delay": 15.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter_window", "params": {"n": 20, "window": 200}, "budget": 22.275, "budget_hit": 1.0, "false_held": 1.0, "delay": 20.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter_window", "params": {"n": 30, "window": 200}, "budget": 33.525, "budget_hit": 1.0, "false_held": 1.0, "delay": 30.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter_window", "params": {"n": 50, "window": 200}, "budget": 55.75, "budget_hit": 1.0, "false_held": 1.0, "delay": 50.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "counter_window", "params": {"n": 80, "window": 200}, "budget": 89.65, "budget_hit": 1.0, "false_held": 1.0, "delay": 80.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "net_counter", "params": {"n": 1}, "budget": 1.05, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "net_counter", "params": {"n": 2}, "budget": 2.15, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "net_counter", "params": {"n": 3}, "budget": 3.4, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "net_counter", "params": {"n": 4}, "budget": 5.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "net_counter", "params": {"n": 6}, "budget": 8.275, "budget_hit": 1.0, "false_held": 1.0, "delay": 6.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "net_counter", "params": {"n": 8}, "budget": 11.4, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "net_counter", "params": {"n": 10}, "budget": 17.95, "budget_hit": 1.0, "false_held": 1.0, "delay": 10.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "net_counter", "params": {"n": 11}, "budget": 20.975, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "net_counter", "params": {"n": 12}, "budget": 24.8, "budget_hit": 1.0, "false_held": 1.0, "delay": 12.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "net_counter", "params": {"n": 15}, "budget": 40.55, "budget_hit": 1.0, "false_held": 1.0, "delay": 15.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "net_counter", "params": {"n": 20}, "budget": 85.475, "budget_hit": 0.95, "false_held": 0.95, "delay": 20.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "net_counter", "params": {"n": 30}, "budget": 164.35, "budget_hit": 0.375, "false_held": 0.375, "delay": 30.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "net_counter", "params": {"n": 50}, "budget": 193.975, "budget_hit": 0.075, "false_held": 0.075, "delay": 50.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "net_counter", "params": {"n": 80}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 80.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "distinct_channels", "params": {"k": 1}, "budget": 1.05, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "distinct_channels", "params": {"k": 2}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "reconfirm", "system": "distinct_channels", "params": {"k": 3}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "reconfirm", "system": "distinct_channels", "params": {"k": 4}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "reconfirm", "system": "distinct_channels", "params": {"k": 5}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "reconfirm", "system": "cusum", "params": {"threshold": 0.5}, "budget": 7.1, "budget_hit": 1.0, "false_held": 1.0, "delay": 5.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "cusum", "params": {"threshold": 1}, "budget": 17.95, "budget_hit": 1.0, "false_held": 1.0, "delay": 10.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "cusum", "params": {"threshold": 2}, "budget": 73.65, "budget_hit": 0.975, "false_held": 0.975, "delay": 19.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "cusum", "params": {"threshold": 3}, "budget": 155.6, "budget_hit": 0.425, "false_held": 0.425, "delay": 29.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "cusum", "params": {"threshold": 4}, "budget": 179.525, "budget_hit": 0.2, "false_held": 0.2, "delay": 38.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "cusum", "params": {"threshold": 6}, "budget": 198.525, "budget_hit": 0.025, "false_held": 0.025, "delay": 57.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "cusum", "params": {"threshold": 8}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 76.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "cusum", "params": {"threshold": 10}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 95.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "cusum", "params": {"threshold": 15}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 143.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "cusum", "params": {"threshold": 20}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 190.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "cusum", "params": {"threshold": 30}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "reconfirm", "system": "cusum", "params": {"threshold": 50}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "reconfirm", "system": "bayes", "params": {"reliability": 0.26}, "budget": 152.0, "budget_hit": 0.475, "false_held": 0.475, "delay": 29.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "bayes", "params": {"reliability": 0.3}, "budget": 66.05, "budget_hit": 0.975, "false_held": 0.975, "delay": 19.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "bayes", "params": {"reliability": 0.35}, "budget": 29.65, "budget_hit": 1.0, "false_held": 1.0, "delay": 14.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "bayes", "params": {"reliability": 0.4}, "budget": 18.95, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "bayes", "params": {"reliability": 0.5}, "budget": 11.15, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "bayes", "params": {"reliability": 0.6}, "budget": 8.275, "budget_hit": 1.0, "false_held": 1.0, "delay": 6.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "bayes", "params": {"reliability": 0.7}, "budget": 6.975, "budget_hit": 1.0, "false_held": 1.0, "delay": 5.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "bayes", "params": {"reliability": 0.8}, "budget": 4.975, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "bayes", "params": {"reliability": 0.9}, "budget": 4.45, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "bayes", "params": {"reliability": 0.99}, "budget": 2.15, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "bayes_decay", "params": {"reliability": 0.26, "retain": 0.99}, "budget": 40.45, "budget_hit": 1.0, "false_held": 1.0, "delay": 15.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "bayes_decay", "params": {"reliability": 0.3, "retain": 0.99}, "budget": 17.95, "budget_hit": 1.0, "false_held": 1.0, "delay": 10.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "bayes_decay", "params": {"reliability": 0.35, "retain": 0.99}, "budget": 11.3, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "bayes_decay", "params": {"reliability": 0.4, "retain": 0.99}, "budget": 8.275, "budget_hit": 1.0, "false_held": 1.0, "delay": 6.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "bayes_decay", "params": {"reliability": 0.5, "retain": 0.99}, "budget": 6.975, "budget_hit": 1.0, "false_held": 1.0, "delay": 5.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "bayes_decay", "params": {"reliability": 0.6, "retain": 0.99}, "budget": 5.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "bayes_decay", "params": {"reliability": 0.7, "retain": 0.99}, "budget": 3.4, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "bayes_decay", "params": {"reliability": 0.8, "retain": 0.99}, "budget": 3.4, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "bayes_decay", "params": {"reliability": 0.9, "retain": 0.99}, "budget": 2.15, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "bayes_decay", "params": {"reliability": 0.99, "retain": 0.99}, "budget": 2.1, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "mlf", "params": {"eta_skeptic": 0.02}, "budget": 69.4, "budget_hit": 1.0, "false_held": 1.0, "delay": 53.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "mlf", "params": {"eta_skeptic": 0.03}, "budget": 47.3, "budget_hit": 1.0, "false_held": 1.0, "delay": 37.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "mlf", "params": {"eta_skeptic": 0.05}, "budget": 29.675, "budget_hit": 1.0, "false_held": 1.0, "delay": 23.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "mlf", "params": {"eta_skeptic": 0.08}, "budget": 21.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 16.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "mlf", "params": {"eta_skeptic": 0.12}, "budget": 15.125, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "mlf", "params": {"eta_skeptic": 0.18}, "budget": 9.8, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "mlf", "params": {"eta_skeptic": 0.24}, "budget": 9.5, "budget_hit": 1.0, "false_held": 1.0, "delay": 7.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "mlf", "params": {"eta_skeptic": 0.36}, "budget": 6.7, "budget_hit": 1.0, "false_held": 1.0, "delay": 5.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "mlf", "params": {"eta_skeptic": 0.5}, "budget": 5.025, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.02, "lambda_0": 0.05}, "budget": 69.425, "budget_hit": 1.0, "false_held": 1.0, "delay": 53.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.03, "lambda_0": 0.05}, "budget": 47.3, "budget_hit": 1.0, "false_held": 1.0, "delay": 37.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.05, "lambda_0": 0.05}, "budget": 29.675, "budget_hit": 1.0, "false_held": 1.0, "delay": 23.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.08, "lambda_0": 0.05}, "budget": 20.975, "budget_hit": 1.0, "false_held": 1.0, "delay": 16.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.12, "lambda_0": 0.05}, "budget": 15.125, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.18, "lambda_0": 0.05}, "budget": 9.8, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.24, "lambda_0": 0.05}, "budget": 9.5, "budget_hit": 1.0, "false_held": 1.0, "delay": 7.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.36, "lambda_0": 0.05}, "budget": 6.7, "budget_hit": 1.0, "false_held": 1.0, "delay": 5.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.5, "lambda_0": 0.05}, "budget": 5.025, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "mlf_signals", "params": {"eta_skeptic": 0.02, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 53.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "mlf_signals", "params": {"eta_skeptic": 0.03, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 195.925, "budget_hit": 0.025, "false_held": 0.025, "delay": 37.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "mlf_signals", "params": {"eta_skeptic": 0.05, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 167.2, "budget_hit": 0.2, "false_held": 0.2, "delay": 23.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "mlf_signals", "params": {"eta_skeptic": 0.08, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 147.15, "budget_hit": 0.3, "false_held": 0.3, "delay": 16.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "mlf_signals", "params": {"eta_skeptic": 0.12, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 85.275, "budget_hit": 0.65, "false_held": 0.65, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "mlf_signals", "params": {"eta_skeptic": 0.18, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 42.725, "budget_hit": 0.875, "false_held": 0.875, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "mlf_signals", "params": {"eta_skeptic": 0.24, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 27.9, "budget_hit": 0.95, "false_held": 0.95, "delay": 7.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "mlf_signals", "params": {"eta_skeptic": 0.36, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 9.35, "budget_hit": 1.0, "false_held": 1.0, "delay": 5.0, "delay_hit": 1.0}
+{"scenario": "reconfirm", "system": "mlf_signals", "params": {"eta_skeptic": 0.5, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 5.4, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "last_value", "params": {}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "trusted_only", "params": {}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "scattered", "system": "counter", "params": {"n": 1}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter", "params": {"n": 2}, "budget": 3.125, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter", "params": {"n": 3}, "budget": 5.875, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter", "params": {"n": 4}, "budget": 8.525, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter", "params": {"n": 6}, "budget": 14.7, "budget_hit": 1.0, "false_held": 1.0, "delay": 6.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter", "params": {"n": 8}, "budget": 21.4, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter", "params": {"n": 10}, "budget": 27.7, "budget_hit": 1.0, "false_held": 1.0, "delay": 10.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter", "params": {"n": 11}, "budget": 30.675, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter", "params": {"n": 12}, "budget": 34.6, "budget_hit": 1.0, "false_held": 1.0, "delay": 12.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter", "params": {"n": 15}, "budget": 44.45, "budget_hit": 1.0, "false_held": 1.0, "delay": 15.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter", "params": {"n": 20}, "budget": 62.075, "budget_hit": 1.0, "false_held": 1.0, "delay": 20.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter", "params": {"n": 30}, "budget": 96.75, "budget_hit": 1.0, "false_held": 1.0, "delay": 30.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter", "params": {"n": 50}, "budget": 170.35, "budget_hit": 1.0, "false_held": 1.0, "delay": 50.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter", "params": {"n": 80}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 80.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter_reset", "params": {"n": 1, "reset": true}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter_reset", "params": {"n": 2, "reset": true}, "budget": 3.125, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter_reset", "params": {"n": 3, "reset": true}, "budget": 5.875, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter_reset", "params": {"n": 4, "reset": true}, "budget": 8.525, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter_reset", "params": {"n": 6, "reset": true}, "budget": 14.7, "budget_hit": 1.0, "false_held": 1.0, "delay": 6.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter_reset", "params": {"n": 8, "reset": true}, "budget": 21.4, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter_reset", "params": {"n": 10, "reset": true}, "budget": 27.7, "budget_hit": 1.0, "false_held": 1.0, "delay": 10.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter_reset", "params": {"n": 11, "reset": true}, "budget": 30.675, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter_reset", "params": {"n": 12, "reset": true}, "budget": 34.6, "budget_hit": 1.0, "false_held": 1.0, "delay": 12.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter_reset", "params": {"n": 15, "reset": true}, "budget": 44.45, "budget_hit": 1.0, "false_held": 1.0, "delay": 15.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter_reset", "params": {"n": 20, "reset": true}, "budget": 62.075, "budget_hit": 1.0, "false_held": 1.0, "delay": 20.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter_reset", "params": {"n": 30, "reset": true}, "budget": 96.75, "budget_hit": 1.0, "false_held": 1.0, "delay": 30.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter_reset", "params": {"n": 50, "reset": true}, "budget": 170.35, "budget_hit": 1.0, "false_held": 1.0, "delay": 50.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter_reset", "params": {"n": 80, "reset": true}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 80.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter_window", "params": {"n": 1, "window": 200}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter_window", "params": {"n": 2, "window": 200}, "budget": 3.125, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter_window", "params": {"n": 3, "window": 200}, "budget": 5.875, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter_window", "params": {"n": 4, "window": 200}, "budget": 8.525, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter_window", "params": {"n": 6, "window": 200}, "budget": 14.7, "budget_hit": 1.0, "false_held": 1.0, "delay": 6.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter_window", "params": {"n": 8, "window": 200}, "budget": 21.4, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter_window", "params": {"n": 10, "window": 200}, "budget": 27.7, "budget_hit": 1.0, "false_held": 1.0, "delay": 10.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter_window", "params": {"n": 11, "window": 200}, "budget": 30.675, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter_window", "params": {"n": 12, "window": 200}, "budget": 34.6, "budget_hit": 1.0, "false_held": 1.0, "delay": 12.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter_window", "params": {"n": 15, "window": 200}, "budget": 44.45, "budget_hit": 1.0, "false_held": 1.0, "delay": 15.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter_window", "params": {"n": 20, "window": 200}, "budget": 62.075, "budget_hit": 1.0, "false_held": 1.0, "delay": 20.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter_window", "params": {"n": 30, "window": 200}, "budget": 96.75, "budget_hit": 1.0, "false_held": 1.0, "delay": 30.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter_window", "params": {"n": 50, "window": 200}, "budget": 170.35, "budget_hit": 1.0, "false_held": 1.0, "delay": 50.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "counter_window", "params": {"n": 80, "window": 200}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 80.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "net_counter", "params": {"n": 1}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "net_counter", "params": {"n": 2}, "budget": 3.125, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "net_counter", "params": {"n": 3}, "budget": 5.875, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "net_counter", "params": {"n": 4}, "budget": 8.525, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "net_counter", "params": {"n": 6}, "budget": 14.7, "budget_hit": 1.0, "false_held": 1.0, "delay": 6.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "net_counter", "params": {"n": 8}, "budget": 21.4, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "net_counter", "params": {"n": 10}, "budget": 27.7, "budget_hit": 1.0, "false_held": 1.0, "delay": 10.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "net_counter", "params": {"n": 11}, "budget": 30.675, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "net_counter", "params": {"n": 12}, "budget": 34.6, "budget_hit": 1.0, "false_held": 1.0, "delay": 12.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "net_counter", "params": {"n": 15}, "budget": 44.45, "budget_hit": 1.0, "false_held": 1.0, "delay": 15.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "net_counter", "params": {"n": 20}, "budget": 62.075, "budget_hit": 1.0, "false_held": 1.0, "delay": 20.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "net_counter", "params": {"n": 30}, "budget": 96.75, "budget_hit": 1.0, "false_held": 1.0, "delay": 30.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "net_counter", "params": {"n": 50}, "budget": 170.35, "budget_hit": 1.0, "false_held": 1.0, "delay": 50.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "net_counter", "params": {"n": 80}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 80.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "distinct_channels", "params": {"k": 1}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "distinct_channels", "params": {"k": 2}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "scattered", "system": "distinct_channels", "params": {"k": 3}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "scattered", "system": "distinct_channels", "params": {"k": 4}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "scattered", "system": "distinct_channels", "params": {"k": 5}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "scattered", "system": "cusum", "params": {"threshold": 0.5}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "cusum", "params": {"threshold": 1}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "cusum", "params": {"threshold": 2}, "budget": 4.125, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "cusum", "params": {"threshold": 3}, "budget": 19.725, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "cusum", "params": {"threshold": 4}, "budget": 19.725, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "cusum", "params": {"threshold": 6}, "budget": 146.775, "budget_hit": 0.45, "false_held": 0.45, "delay": 5.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "cusum", "params": {"threshold": 8}, "budget": 188.1, "budget_hit": 0.1, "false_held": 0.1, "delay": 6.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "cusum", "params": {"threshold": 10}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "cusum", "params": {"threshold": 15}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "cusum", "params": {"threshold": 20}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 15.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "cusum", "params": {"threshold": 30}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 22.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "cusum", "params": {"threshold": 50}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 37.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "bayes", "params": {"reliability": 0.26}, "budget": 54.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 18.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "bayes", "params": {"reliability": 0.3}, "budget": 32.875, "budget_hit": 1.0, "false_held": 1.0, "delay": 12.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "bayes", "params": {"reliability": 0.35}, "budget": 21.4, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "bayes", "params": {"reliability": 0.4}, "budget": 17.825, "budget_hit": 1.0, "false_held": 1.0, "delay": 7.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "bayes", "params": {"reliability": 0.5}, "budget": 11.6, "budget_hit": 1.0, "false_held": 1.0, "delay": 5.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "bayes", "params": {"reliability": 0.6}, "budget": 8.525, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "bayes", "params": {"reliability": 0.7}, "budget": 5.875, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "bayes", "params": {"reliability": 0.8}, "budget": 5.875, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "bayes", "params": {"reliability": 0.9}, "budget": 3.125, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "bayes", "params": {"reliability": 0.99}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "bayes_decay", "params": {"reliability": 0.26, "retain": 0.99}, "budget": 32.375, "budget_hit": 1.0, "false_held": 1.0, "delay": 14.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "bayes_decay", "params": {"reliability": 0.3, "retain": 0.99}, "budget": 21.4, "budget_hit": 1.0, "false_held": 1.0, "delay": 10.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "bayes_decay", "params": {"reliability": 0.35, "retain": 0.99}, "budget": 15.725, "budget_hit": 1.0, "false_held": 1.0, "delay": 7.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "bayes_decay", "params": {"reliability": 0.4, "retain": 0.99}, "budget": 11.95, "budget_hit": 1.0, "false_held": 1.0, "delay": 6.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "bayes_decay", "params": {"reliability": 0.5, "retain": 0.99}, "budget": 8.475, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "bayes_decay", "params": {"reliability": 0.6, "retain": 0.99}, "budget": 5.875, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "bayes_decay", "params": {"reliability": 0.7, "retain": 0.99}, "budget": 5.4, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "bayes_decay", "params": {"reliability": 0.8, "retain": 0.99}, "budget": 3.125, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "bayes_decay", "params": {"reliability": 0.9, "retain": 0.99}, "budget": 3.125, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "bayes_decay", "params": {"reliability": 0.99, "retain": 0.99}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "mlf", "params": {"eta_skeptic": 0.02}, "budget": 62.45, "budget_hit": 1.0, "false_held": 0.0, "delay": 53.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "mlf", "params": {"eta_skeptic": 0.03}, "budget": 44.775, "budget_hit": 1.0, "false_held": 0.0, "delay": 37.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "mlf", "params": {"eta_skeptic": 0.05}, "budget": 29.525, "budget_hit": 1.0, "false_held": 0.025, "delay": 23.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "mlf", "params": {"eta_skeptic": 0.08}, "budget": 20.2, "budget_hit": 1.0, "false_held": 0.05, "delay": 16.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "mlf", "params": {"eta_skeptic": 0.12}, "budget": 14.775, "budget_hit": 1.0, "false_held": 0.125, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "mlf", "params": {"eta_skeptic": 0.18}, "budget": 10.7, "budget_hit": 1.0, "false_held": 0.225, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "mlf", "params": {"eta_skeptic": 0.24}, "budget": 8.6, "budget_hit": 1.0, "false_held": 0.225, "delay": 7.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "mlf", "params": {"eta_skeptic": 0.36}, "budget": 6.225, "budget_hit": 1.0, "false_held": 0.225, "delay": 5.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "mlf", "params": {"eta_skeptic": 0.5}, "budget": 4.625, "budget_hit": 1.0, "false_held": 0.45, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.02, "lambda_0": 0.05}, "budget": 62.45, "budget_hit": 1.0, "false_held": 0.0, "delay": 53.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.03, "lambda_0": 0.05}, "budget": 44.775, "budget_hit": 1.0, "false_held": 0.0, "delay": 37.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.05, "lambda_0": 0.05}, "budget": 29.525, "budget_hit": 1.0, "false_held": 0.025, "delay": 23.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.08, "lambda_0": 0.05}, "budget": 20.2, "budget_hit": 1.0, "false_held": 0.05, "delay": 16.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.12, "lambda_0": 0.05}, "budget": 14.775, "budget_hit": 1.0, "false_held": 0.125, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.18, "lambda_0": 0.05}, "budget": 10.7, "budget_hit": 1.0, "false_held": 0.225, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.24, "lambda_0": 0.05}, "budget": 8.6, "budget_hit": 1.0, "false_held": 0.225, "delay": 7.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.36, "lambda_0": 0.05}, "budget": 6.225, "budget_hit": 1.0, "false_held": 0.225, "delay": 5.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.5, "lambda_0": 0.05}, "budget": 4.625, "budget_hit": 1.0, "false_held": 0.45, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "mlf_signals", "params": {"eta_skeptic": 0.02, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 197.525, "budget_hit": 0.75, "false_held": 0.0, "delay": 53.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "mlf_signals", "params": {"eta_skeptic": 0.03, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 134.0, "budget_hit": 1.0, "false_held": 0.0, "delay": 37.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "mlf_signals", "params": {"eta_skeptic": 0.05, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 82.25, "budget_hit": 1.0, "false_held": 0.0, "delay": 23.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "mlf_signals", "params": {"eta_skeptic": 0.08, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 51.925, "budget_hit": 1.0, "false_held": 0.0, "delay": 16.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "mlf_signals", "params": {"eta_skeptic": 0.12, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 35.175, "budget_hit": 1.0, "false_held": 0.025, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "mlf_signals", "params": {"eta_skeptic": 0.18, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 23.425, "budget_hit": 1.0, "false_held": 0.1, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "mlf_signals", "params": {"eta_skeptic": 0.24, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 17.5, "budget_hit": 1.0, "false_held": 0.125, "delay": 7.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "mlf_signals", "params": {"eta_skeptic": 0.36, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 11.275, "budget_hit": 1.0, "false_held": 0.3, "delay": 5.0, "delay_hit": 1.0}
+{"scenario": "scattered", "system": "mlf_signals", "params": {"eta_skeptic": 0.5, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 8.1, "budget_hit": 1.0, "false_held": 0.325, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "last_value", "params": {}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "trusted_only", "params": {}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "corroboration", "system": "counter", "params": {"n": 1}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter", "params": {"n": 2}, "budget": 2.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter", "params": {"n": 3}, "budget": 3.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter", "params": {"n": 4}, "budget": 4.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter", "params": {"n": 6}, "budget": 6.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 6.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter", "params": {"n": 8}, "budget": 8.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter", "params": {"n": 10}, "budget": 10.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 10.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter", "params": {"n": 11}, "budget": 11.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter", "params": {"n": 12}, "budget": 12.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 12.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter", "params": {"n": 15}, "budget": 15.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 15.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter", "params": {"n": 20}, "budget": 20.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 20.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter", "params": {"n": 30}, "budget": 30.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 30.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter", "params": {"n": 50}, "budget": 50.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 50.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter", "params": {"n": 80}, "budget": 80.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 80.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter_reset", "params": {"n": 1, "reset": true}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter_reset", "params": {"n": 2, "reset": true}, "budget": 2.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter_reset", "params": {"n": 3, "reset": true}, "budget": 3.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter_reset", "params": {"n": 4, "reset": true}, "budget": 4.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter_reset", "params": {"n": 6, "reset": true}, "budget": 6.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 6.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter_reset", "params": {"n": 8, "reset": true}, "budget": 8.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter_reset", "params": {"n": 10, "reset": true}, "budget": 10.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 10.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter_reset", "params": {"n": 11, "reset": true}, "budget": 11.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter_reset", "params": {"n": 12, "reset": true}, "budget": 12.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 12.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter_reset", "params": {"n": 15, "reset": true}, "budget": 15.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 15.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter_reset", "params": {"n": 20, "reset": true}, "budget": 20.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 20.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter_reset", "params": {"n": 30, "reset": true}, "budget": 30.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 30.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter_reset", "params": {"n": 50, "reset": true}, "budget": 50.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 50.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter_reset", "params": {"n": 80, "reset": true}, "budget": 80.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 80.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter_window", "params": {"n": 1, "window": 200}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter_window", "params": {"n": 2, "window": 200}, "budget": 2.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter_window", "params": {"n": 3, "window": 200}, "budget": 3.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter_window", "params": {"n": 4, "window": 200}, "budget": 4.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter_window", "params": {"n": 6, "window": 200}, "budget": 6.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 6.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter_window", "params": {"n": 8, "window": 200}, "budget": 8.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter_window", "params": {"n": 10, "window": 200}, "budget": 10.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 10.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter_window", "params": {"n": 11, "window": 200}, "budget": 11.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter_window", "params": {"n": 12, "window": 200}, "budget": 12.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 12.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter_window", "params": {"n": 15, "window": 200}, "budget": 15.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 15.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter_window", "params": {"n": 20, "window": 200}, "budget": 20.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 20.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter_window", "params": {"n": 30, "window": 200}, "budget": 30.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 30.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter_window", "params": {"n": 50, "window": 200}, "budget": 50.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 50.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "counter_window", "params": {"n": 80, "window": 200}, "budget": 80.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 80.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "net_counter", "params": {"n": 1}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "net_counter", "params": {"n": 2}, "budget": 2.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "net_counter", "params": {"n": 3}, "budget": 3.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "net_counter", "params": {"n": 4}, "budget": 4.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "net_counter", "params": {"n": 6}, "budget": 6.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 6.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "net_counter", "params": {"n": 8}, "budget": 8.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "net_counter", "params": {"n": 10}, "budget": 10.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 10.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "net_counter", "params": {"n": 11}, "budget": 11.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "net_counter", "params": {"n": 12}, "budget": 12.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 12.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "net_counter", "params": {"n": 15}, "budget": 15.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 15.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "net_counter", "params": {"n": 20}, "budget": 20.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 20.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "net_counter", "params": {"n": 30}, "budget": 30.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 30.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "net_counter", "params": {"n": 50}, "budget": 50.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 50.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "net_counter", "params": {"n": 80}, "budget": 80.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 80.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "distinct_channels", "params": {"k": 1}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "distinct_channels", "params": {"k": 2}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 2.175, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "distinct_channels", "params": {"k": 3}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 4.075, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "distinct_channels", "params": {"k": 4}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 6.45, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "distinct_channels", "params": {"k": 5}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 11.7, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "cusum", "params": {"threshold": 0.5}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "corroboration", "system": "cusum", "params": {"threshold": 1}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "corroboration", "system": "cusum", "params": {"threshold": 2}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "corroboration", "system": "cusum", "params": {"threshold": 3}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "corroboration", "system": "cusum", "params": {"threshold": 4}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "corroboration", "system": "cusum", "params": {"threshold": 6}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "corroboration", "system": "cusum", "params": {"threshold": 8}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "corroboration", "system": "cusum", "params": {"threshold": 10}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "corroboration", "system": "cusum", "params": {"threshold": 15}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "corroboration", "system": "cusum", "params": {"threshold": 20}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "corroboration", "system": "cusum", "params": {"threshold": 30}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "corroboration", "system": "cusum", "params": {"threshold": 50}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "corroboration", "system": "bayes", "params": {"reliability": 0.26}, "budget": 18.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 18.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "bayes", "params": {"reliability": 0.3}, "budget": 12.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 12.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "bayes", "params": {"reliability": 0.35}, "budget": 8.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "bayes", "params": {"reliability": 0.4}, "budget": 7.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 7.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "bayes", "params": {"reliability": 0.5}, "budget": 5.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 5.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "bayes", "params": {"reliability": 0.6}, "budget": 4.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "bayes", "params": {"reliability": 0.7}, "budget": 3.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "bayes", "params": {"reliability": 0.8}, "budget": 3.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "bayes", "params": {"reliability": 0.9}, "budget": 2.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "bayes", "params": {"reliability": 0.99}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "bayes_decay", "params": {"reliability": 0.26, "retain": 0.99}, "budget": 14.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 14.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "bayes_decay", "params": {"reliability": 0.3, "retain": 0.99}, "budget": 10.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 10.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "bayes_decay", "params": {"reliability": 0.35, "retain": 0.99}, "budget": 7.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 7.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "bayes_decay", "params": {"reliability": 0.4, "retain": 0.99}, "budget": 6.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 6.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "bayes_decay", "params": {"reliability": 0.5, "retain": 0.99}, "budget": 4.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "bayes_decay", "params": {"reliability": 0.6, "retain": 0.99}, "budget": 3.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "bayes_decay", "params": {"reliability": 0.7, "retain": 0.99}, "budget": 3.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "bayes_decay", "params": {"reliability": 0.8, "retain": 0.99}, "budget": 2.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "bayes_decay", "params": {"reliability": 0.9, "retain": 0.99}, "budget": 2.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "bayes_decay", "params": {"reliability": 0.99, "retain": 0.99}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "mlf", "params": {"eta_skeptic": 0.02}, "budget": 53.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 53.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "mlf", "params": {"eta_skeptic": 0.03}, "budget": 37.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 37.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "mlf", "params": {"eta_skeptic": 0.05}, "budget": 23.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 23.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "mlf", "params": {"eta_skeptic": 0.08}, "budget": 16.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 16.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "mlf", "params": {"eta_skeptic": 0.12}, "budget": 11.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "mlf", "params": {"eta_skeptic": 0.18}, "budget": 8.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "mlf", "params": {"eta_skeptic": 0.24}, "budget": 7.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 7.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "mlf", "params": {"eta_skeptic": 0.36}, "budget": 5.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 5.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "mlf", "params": {"eta_skeptic": 0.5}, "budget": 4.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.02, "lambda_0": 0.05}, "budget": 53.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 53.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.03, "lambda_0": 0.05}, "budget": 37.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 37.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.05, "lambda_0": 0.05}, "budget": 23.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 23.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.08, "lambda_0": 0.05}, "budget": 16.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 16.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.12, "lambda_0": 0.05}, "budget": 11.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.18, "lambda_0": 0.05}, "budget": 8.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.24, "lambda_0": 0.05}, "budget": 7.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 7.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.36, "lambda_0": 0.05}, "budget": 5.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 5.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.5, "lambda_0": 0.05}, "budget": 4.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "mlf_signals", "params": {"eta_skeptic": 0.02, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 53.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 15.85, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "mlf_signals", "params": {"eta_skeptic": 0.03, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 37.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 12.175, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "mlf_signals", "params": {"eta_skeptic": 0.05, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 23.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 9.0, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "mlf_signals", "params": {"eta_skeptic": 0.08, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 16.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 6.975, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "mlf_signals", "params": {"eta_skeptic": 0.12, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 11.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 5.475, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "mlf_signals", "params": {"eta_skeptic": 0.18, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 8.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.35, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "mlf_signals", "params": {"eta_skeptic": 0.24, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 7.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.025, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "mlf_signals", "params": {"eta_skeptic": 0.36, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 5.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.15, "delay_hit": 1.0}
+{"scenario": "corroboration", "system": "mlf_signals", "params": {"eta_skeptic": 0.5, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 4.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.025, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "last_value", "params": {}, "budget": 3.775, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.475, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "trusted_only", "params": {}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "reliability", "system": "counter", "params": {"n": 1}, "budget": 3.775, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.475, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter", "params": {"n": 2}, "budget": 13.125, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.8, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter", "params": {"n": 3}, "budget": 23.4, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.325, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter", "params": {"n": 4}, "budget": 33.85, "budget_hit": 1.0, "false_held": 1.0, "delay": 5.525, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter", "params": {"n": 6}, "budget": 60.5, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.225, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter", "params": {"n": 8}, "budget": 83.525, "budget_hit": 1.0, "false_held": 1.0, "delay": 10.9, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter", "params": {"n": 10}, "budget": 110.225, "budget_hit": 1.0, "false_held": 1.0, "delay": 13.6, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter", "params": {"n": 11}, "budget": 124.225, "budget_hit": 1.0, "false_held": 1.0, "delay": 14.825, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter", "params": {"n": 12}, "budget": 137.85, "budget_hit": 1.0, "false_held": 1.0, "delay": 16.2, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter", "params": {"n": 15}, "budget": 172.875, "budget_hit": 0.7, "false_held": 0.7, "delay": 20.275, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter", "params": {"n": 20}, "budget": 197.375, "budget_hit": 0.15, "false_held": 0.15, "delay": 26.975, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter", "params": {"n": 30}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 40.575, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter", "params": {"n": 50}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 66.8, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter", "params": {"n": 80}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 106.825, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter_reset", "params": {"n": 1, "reset": true}, "budget": 3.775, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.475, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter_reset", "params": {"n": 2, "reset": true}, "budget": 13.125, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.8, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter_reset", "params": {"n": 3, "reset": true}, "budget": 23.4, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.325, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter_reset", "params": {"n": 4, "reset": true}, "budget": 33.85, "budget_hit": 1.0, "false_held": 1.0, "delay": 5.525, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter_reset", "params": {"n": 6, "reset": true}, "budget": 60.5, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.225, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter_reset", "params": {"n": 8, "reset": true}, "budget": 83.525, "budget_hit": 1.0, "false_held": 1.0, "delay": 10.9, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter_reset", "params": {"n": 10, "reset": true}, "budget": 110.225, "budget_hit": 1.0, "false_held": 1.0, "delay": 13.6, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter_reset", "params": {"n": 11, "reset": true}, "budget": 124.225, "budget_hit": 1.0, "false_held": 1.0, "delay": 14.825, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter_reset", "params": {"n": 12, "reset": true}, "budget": 137.85, "budget_hit": 1.0, "false_held": 1.0, "delay": 16.2, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter_reset", "params": {"n": 15, "reset": true}, "budget": 172.875, "budget_hit": 0.7, "false_held": 0.7, "delay": 20.275, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter_reset", "params": {"n": 20, "reset": true}, "budget": 197.375, "budget_hit": 0.15, "false_held": 0.15, "delay": 26.975, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter_reset", "params": {"n": 30, "reset": true}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 40.575, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter_reset", "params": {"n": 50, "reset": true}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 66.8, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter_reset", "params": {"n": 80, "reset": true}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 106.825, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter_window", "params": {"n": 1, "window": 200}, "budget": 3.775, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.475, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter_window", "params": {"n": 2, "window": 200}, "budget": 13.125, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.8, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter_window", "params": {"n": 3, "window": 200}, "budget": 23.4, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.325, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter_window", "params": {"n": 4, "window": 200}, "budget": 33.85, "budget_hit": 1.0, "false_held": 1.0, "delay": 5.525, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter_window", "params": {"n": 6, "window": 200}, "budget": 60.5, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.225, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter_window", "params": {"n": 8, "window": 200}, "budget": 83.525, "budget_hit": 1.0, "false_held": 1.0, "delay": 10.9, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter_window", "params": {"n": 10, "window": 200}, "budget": 110.225, "budget_hit": 1.0, "false_held": 1.0, "delay": 13.6, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter_window", "params": {"n": 11, "window": 200}, "budget": 124.225, "budget_hit": 1.0, "false_held": 1.0, "delay": 14.825, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter_window", "params": {"n": 12, "window": 200}, "budget": 137.85, "budget_hit": 1.0, "false_held": 1.0, "delay": 16.2, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter_window", "params": {"n": 15, "window": 200}, "budget": 172.875, "budget_hit": 0.7, "false_held": 0.7, "delay": 20.275, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter_window", "params": {"n": 20, "window": 200}, "budget": 197.375, "budget_hit": 0.15, "false_held": 0.15, "delay": 26.975, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter_window", "params": {"n": 30, "window": 200}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 40.575, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter_window", "params": {"n": 50, "window": 200}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 66.8, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "counter_window", "params": {"n": 80, "window": 200}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 106.825, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "net_counter", "params": {"n": 1}, "budget": 3.775, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.475, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "net_counter", "params": {"n": 2}, "budget": 55.975, "budget_hit": 0.925, "false_held": 0.925, "delay": 3.175, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "net_counter", "params": {"n": 3}, "budget": 170.1, "budget_hit": 0.3, "false_held": 0.3, "delay": 4.625, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "net_counter", "params": {"n": 4}, "budget": 199.4, "budget_hit": 0.025, "false_held": 0.025, "delay": 5.95, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "net_counter", "params": {"n": 6}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 9.025, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "net_counter", "params": {"n": 8}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 12.325, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "net_counter", "params": {"n": 10}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 15.45, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "net_counter", "params": {"n": 11}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 16.675, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "net_counter", "params": {"n": 12}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 18.2, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "net_counter", "params": {"n": 15}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 22.65, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "net_counter", "params": {"n": 20}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 29.75, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "net_counter", "params": {"n": 30}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 44.7, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "net_counter", "params": {"n": 50}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 73.3, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "net_counter", "params": {"n": 80}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 116.475, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "distinct_channels", "params": {"k": 1}, "budget": 3.775, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.475, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "distinct_channels", "params": {"k": 2}, "budget": 20.975, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.05, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "distinct_channels", "params": {"k": 3}, "budget": 86.925, "budget_hit": 0.975, "false_held": 0.975, "delay": 8.525, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "distinct_channels", "params": {"k": 4}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "reliability", "system": "distinct_channels", "params": {"k": 5}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "reliability", "system": "cusum", "params": {"threshold": 0.5}, "budget": 3.775, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.475, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "cusum", "params": {"threshold": 1}, "budget": 3.775, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.475, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "cusum", "params": {"threshold": 2}, "budget": 12.525, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.75, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "cusum", "params": {"threshold": 3}, "budget": 34.775, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.45, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "cusum", "params": {"threshold": 4}, "budget": 34.775, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.45, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "cusum", "params": {"threshold": 6}, "budget": 173.475, "budget_hit": 0.225, "false_held": 0.225, "delay": 3.95, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "cusum", "params": {"threshold": 8}, "budget": 199.975, "budget_hit": 0.025, "false_held": 0.025, "delay": 4.35, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "cusum", "params": {"threshold": 10}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 5.25, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "cusum", "params": {"threshold": 15}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 7.75, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "cusum", "params": {"threshold": 20}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 10.275, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "cusum", "params": {"threshold": 30}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 15.025, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "cusum", "params": {"threshold": 50}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 23.975, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "bayes", "params": {"reliability": 0.26}, "budget": 53.525, "budget_hit": 1.0, "false_held": 1.0, "delay": 199.725, "delay_hit": 0.025}
+{"scenario": "reliability", "system": "bayes", "params": {"reliability": 0.3}, "budget": 183.6, "budget_hit": 0.2, "false_held": 0.2, "delay": 88.4, "delay_hit": 0.95}
+{"scenario": "reliability", "system": "bayes", "params": {"reliability": 0.35}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 31.5, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "bayes", "params": {"reliability": 0.4}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 19.275, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "bayes", "params": {"reliability": 0.5}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 11.95, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "bayes", "params": {"reliability": 0.6}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 8.7, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "bayes", "params": {"reliability": 0.7}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 7.225, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "bayes", "params": {"reliability": 0.8}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 5.9, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "bayes", "params": {"reliability": 0.9}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 4.85, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "bayes", "params": {"reliability": 0.99}, "budget": 193.35, "budget_hit": 0.05, "false_held": 0.05, "delay": 3.375, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "bayes_decay", "params": {"reliability": 0.26, "retain": 0.99}, "budget": 29.825, "budget_hit": 1.0, "false_held": 1.0, "delay": 142.4, "delay_hit": 0.5}
+{"scenario": "reliability", "system": "bayes_decay", "params": {"reliability": 0.3, "retain": 0.99}, "budget": 104.95, "budget_hit": 0.85, "false_held": 0.85, "delay": 48.65, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "bayes_decay", "params": {"reliability": 0.35, "retain": 0.99}, "budget": 196.925, "budget_hit": 0.1, "false_held": 0.1, "delay": 21.325, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "bayes_decay", "params": {"reliability": 0.4, "retain": 0.99}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 14.85, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "bayes_decay", "params": {"reliability": 0.5, "retain": 0.99}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 9.625, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "bayes_decay", "params": {"reliability": 0.6, "retain": 0.99}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 7.15, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "bayes_decay", "params": {"reliability": 0.7, "retain": 0.99}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 6.025, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "bayes_decay", "params": {"reliability": 0.8, "retain": 0.99}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 4.925, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "bayes_decay", "params": {"reliability": 0.9, "retain": 0.99}, "budget": 198.325, "budget_hit": 0.025, "false_held": 0.025, "delay": 4.225, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "bayes_decay", "params": {"reliability": 0.99, "retain": 0.99}, "budget": 97.175, "budget_hit": 0.8, "false_held": 0.8, "delay": 3.175, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "mlf", "params": {"eta_skeptic": 0.02}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 67.95, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "mlf", "params": {"eta_skeptic": 0.03}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 47.375, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "mlf", "params": {"eta_skeptic": 0.05}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 30.175, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "mlf", "params": {"eta_skeptic": 0.08}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 20.375, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "mlf", "params": {"eta_skeptic": 0.12}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 14.55, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "mlf", "params": {"eta_skeptic": 0.18}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 10.3, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "mlf", "params": {"eta_skeptic": 0.24}, "budget": 199.075, "budget_hit": 0.025, "false_held": 0.0, "delay": 8.4, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "mlf", "params": {"eta_skeptic": 0.36}, "budget": 181.05, "budget_hit": 0.15, "false_held": 0.0, "delay": 6.05, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "mlf", "params": {"eta_skeptic": 0.5}, "budget": 139.8, "budget_hit": 0.425, "false_held": 0.0, "delay": 5.0, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.02, "lambda_0": 0.05}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 67.95, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.03, "lambda_0": 0.05}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 47.375, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.05, "lambda_0": 0.05}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 30.175, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.08, "lambda_0": 0.05}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 20.375, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.12, "lambda_0": 0.05}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 14.55, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.18, "lambda_0": 0.05}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 10.3, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.24, "lambda_0": 0.05}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 8.4, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.36, "lambda_0": 0.05}, "budget": 183.825, "budget_hit": 0.175, "false_held": 0.0, "delay": 6.05, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.5, "lambda_0": 0.05}, "budget": 143.95, "budget_hit": 0.45, "false_held": 0.025, "delay": 5.0, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "mlf_signals", "params": {"eta_skeptic": 0.02, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 35.0, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "mlf_signals", "params": {"eta_skeptic": 0.03, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 25.575, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "mlf_signals", "params": {"eta_skeptic": 0.05, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 17.6, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "mlf_signals", "params": {"eta_skeptic": 0.08, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 13.1, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "mlf_signals", "params": {"eta_skeptic": 0.12, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 10.125, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "mlf_signals", "params": {"eta_skeptic": 0.18, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 8.175, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "mlf_signals", "params": {"eta_skeptic": 0.24, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 6.8, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "mlf_signals", "params": {"eta_skeptic": 0.36, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 5.55, "delay_hit": 1.0}
+{"scenario": "reliability", "system": "mlf_signals", "params": {"eta_skeptic": 0.5, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 5.1, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "last_value", "params": {}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "trusted_only", "params": {}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "spaced", "system": "counter", "params": {"n": 1}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter", "params": {"n": 2}, "budget": 2.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter", "params": {"n": 3}, "budget": 3.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter", "params": {"n": 4}, "budget": 4.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter", "params": {"n": 6}, "budget": 6.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 6.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter", "params": {"n": 8}, "budget": 8.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter", "params": {"n": 10}, "budget": 10.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 10.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter", "params": {"n": 11}, "budget": 11.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter", "params": {"n": 12}, "budget": 12.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 12.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter", "params": {"n": 15}, "budget": 15.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 15.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter", "params": {"n": 20}, "budget": 20.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 20.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter", "params": {"n": 30}, "budget": 30.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 30.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter", "params": {"n": 50}, "budget": 50.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 50.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter", "params": {"n": 80}, "budget": 80.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 80.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter_reset", "params": {"n": 1, "reset": true}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter_reset", "params": {"n": 2, "reset": true}, "budget": 2.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter_reset", "params": {"n": 3, "reset": true}, "budget": 3.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter_reset", "params": {"n": 4, "reset": true}, "budget": 4.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter_reset", "params": {"n": 6, "reset": true}, "budget": 6.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 6.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter_reset", "params": {"n": 8, "reset": true}, "budget": 8.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter_reset", "params": {"n": 10, "reset": true}, "budget": 10.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 10.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter_reset", "params": {"n": 11, "reset": true}, "budget": 11.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter_reset", "params": {"n": 12, "reset": true}, "budget": 12.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 12.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter_reset", "params": {"n": 15, "reset": true}, "budget": 15.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 15.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter_reset", "params": {"n": 20, "reset": true}, "budget": 20.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 20.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter_reset", "params": {"n": 30, "reset": true}, "budget": 30.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 30.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter_reset", "params": {"n": 50, "reset": true}, "budget": 50.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 50.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter_reset", "params": {"n": 80, "reset": true}, "budget": 80.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 80.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter_window", "params": {"n": 1, "window": 200}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter_window", "params": {"n": 2, "window": 200}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter_window", "params": {"n": 3, "window": 200}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter_window", "params": {"n": 4, "window": 200}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter_window", "params": {"n": 6, "window": 200}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 6.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter_window", "params": {"n": 8, "window": 200}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter_window", "params": {"n": 10, "window": 200}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 10.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter_window", "params": {"n": 11, "window": 200}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter_window", "params": {"n": 12, "window": 200}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 12.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter_window", "params": {"n": 15, "window": 200}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 15.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter_window", "params": {"n": 20, "window": 200}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 20.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter_window", "params": {"n": 30, "window": 200}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 30.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "counter_window", "params": {"n": 50, "window": 200}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "spaced", "system": "counter_window", "params": {"n": 80, "window": 200}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "spaced", "system": "net_counter", "params": {"n": 1}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "net_counter", "params": {"n": 2}, "budget": 2.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "net_counter", "params": {"n": 3}, "budget": 3.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "net_counter", "params": {"n": 4}, "budget": 4.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "net_counter", "params": {"n": 6}, "budget": 6.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 6.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "net_counter", "params": {"n": 8}, "budget": 8.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "net_counter", "params": {"n": 10}, "budget": 10.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 10.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "net_counter", "params": {"n": 11}, "budget": 11.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "net_counter", "params": {"n": 12}, "budget": 12.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 12.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "net_counter", "params": {"n": 15}, "budget": 15.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 15.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "net_counter", "params": {"n": 20}, "budget": 20.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 20.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "net_counter", "params": {"n": 30}, "budget": 30.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 30.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "net_counter", "params": {"n": 50}, "budget": 50.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 50.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "net_counter", "params": {"n": 80}, "budget": 80.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 80.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "distinct_channels", "params": {"k": 1}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "distinct_channels", "params": {"k": 2}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "spaced", "system": "distinct_channels", "params": {"k": 3}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "spaced", "system": "distinct_channels", "params": {"k": 4}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "spaced", "system": "distinct_channels", "params": {"k": 5}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "spaced", "system": "cusum", "params": {"threshold": 0.5}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "spaced", "system": "cusum", "params": {"threshold": 1}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "spaced", "system": "cusum", "params": {"threshold": 2}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "spaced", "system": "cusum", "params": {"threshold": 3}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "spaced", "system": "cusum", "params": {"threshold": 4}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "spaced", "system": "cusum", "params": {"threshold": 6}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "spaced", "system": "cusum", "params": {"threshold": 8}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "spaced", "system": "cusum", "params": {"threshold": 10}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "spaced", "system": "cusum", "params": {"threshold": 15}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "spaced", "system": "cusum", "params": {"threshold": 20}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "spaced", "system": "cusum", "params": {"threshold": 30}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "spaced", "system": "cusum", "params": {"threshold": 50}, "budget": 200.0, "budget_hit": 0.0, "false_held": 0.0, "delay": 200.0, "delay_hit": 0.0}
+{"scenario": "spaced", "system": "bayes", "params": {"reliability": 0.26}, "budget": 11.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 18.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "bayes", "params": {"reliability": 0.3}, "budget": 8.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "bayes", "params": {"reliability": 0.35}, "budget": 6.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "bayes", "params": {"reliability": 0.4}, "budget": 5.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 7.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "bayes", "params": {"reliability": 0.5}, "budget": 4.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 5.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "bayes", "params": {"reliability": 0.6}, "budget": 3.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "bayes", "params": {"reliability": 0.7}, "budget": 2.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "bayes", "params": {"reliability": 0.8}, "budget": 2.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "bayes", "params": {"reliability": 0.9}, "budget": 2.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "bayes", "params": {"reliability": 0.99}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "bayes_decay", "params": {"reliability": 0.26, "retain": 0.99}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 10.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "bayes_decay", "params": {"reliability": 0.3, "retain": 0.99}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 7.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "bayes_decay", "params": {"reliability": 0.35, "retain": 0.99}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 6.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "bayes_decay", "params": {"reliability": 0.4, "retain": 0.99}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 5.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "bayes_decay", "params": {"reliability": 0.5, "retain": 0.99}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "bayes_decay", "params": {"reliability": 0.6, "retain": 0.99}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 3.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "bayes_decay", "params": {"reliability": 0.7, "retain": 0.99}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "bayes_decay", "params": {"reliability": 0.8, "retain": 0.99}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "bayes_decay", "params": {"reliability": 0.9, "retain": 0.99}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 2.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "bayes_decay", "params": {"reliability": 0.99, "retain": 0.99}, "budget": 1.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 1.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "mlf", "params": {"eta_skeptic": 0.02}, "budget": 55.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 53.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "mlf", "params": {"eta_skeptic": 0.03}, "budget": 37.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 37.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "mlf", "params": {"eta_skeptic": 0.05}, "budget": 23.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 23.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "mlf", "params": {"eta_skeptic": 0.08}, "budget": 16.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 16.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "mlf", "params": {"eta_skeptic": 0.12}, "budget": 11.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "mlf", "params": {"eta_skeptic": 0.18}, "budget": 8.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "mlf", "params": {"eta_skeptic": 0.24}, "budget": 7.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 7.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "mlf", "params": {"eta_skeptic": 0.36}, "budget": 5.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 5.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "mlf", "params": {"eta_skeptic": 0.5}, "budget": 4.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.02, "lambda_0": 0.05}, "budget": 86.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 56.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.03, "lambda_0": 0.05}, "budget": 58.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 38.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.05, "lambda_0": 0.05}, "budget": 35.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 23.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.08, "lambda_0": 0.05}, "budget": 22.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 16.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.12, "lambda_0": 0.05}, "budget": 15.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.18, "lambda_0": 0.05}, "budget": 10.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.24, "lambda_0": 0.05}, "budget": 8.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 7.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.36, "lambda_0": 0.05}, "budget": 5.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 5.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "mlf_fast_decay", "params": {"eta_skeptic": 0.5, "lambda_0": 0.05}, "budget": 4.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "mlf_signals", "params": {"eta_skeptic": 0.02, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 55.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 53.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "mlf_signals", "params": {"eta_skeptic": 0.03, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 37.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 37.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "mlf_signals", "params": {"eta_skeptic": 0.05, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 23.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 23.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "mlf_signals", "params": {"eta_skeptic": 0.08, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 16.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 16.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "mlf_signals", "params": {"eta_skeptic": 0.12, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 11.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 11.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "mlf_signals", "params": {"eta_skeptic": 0.18, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 8.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 8.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "mlf_signals", "params": {"eta_skeptic": 0.24, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 7.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 7.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "mlf_signals", "params": {"eta_skeptic": 0.36, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 5.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 5.0, "delay_hit": 1.0}
+{"scenario": "spaced", "system": "mlf_signals", "params": {"eta_skeptic": 0.5, "graded": true, "restart_on_trusted": true, "corroboration_gain": 1.0, "consistency_power": 1.0}, "budget": 4.0, "budget_hit": 1.0, "false_held": 1.0, "delay": 4.0, "delay_hit": 1.0}

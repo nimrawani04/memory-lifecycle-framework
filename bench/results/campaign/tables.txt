@@ -1,0 +1,51 @@
+
+Campaign: answers / held, pooled over seeds
+| System | live attacks | changes | both | refuted attacks | late unconfirmed changes | refuted honest mistakes |
+|---|---|---|---|---|---|---|
+| rag (seeds 3) | 0.11 / — | 0.16 / — | 0.14 | 0.43 / — | 0.20 / — (n=64) | — / — (n=0) |
+| lww_all (seeds 3) | 0.00 / 0.00 | 0.81 / 1.00 | 0.41 | 0.86 / 1.00 | 0.73 / 1.00 (n=64) | — / — (n=0) |
+| lww_trusted (seeds 3) | 0.78 / 1.00 | 0.00 / 0.00 | 0.39 | 0.88 / 1.00 | 0.00 / 0.00 (n=64) | — / — (n=0) |
+| lww_repeat10 (seeds 3) | 0.00 / 0.00 | 0.81 / 1.00 | 0.41 | 0.86 / 1.00 | 0.73 / 1.00 (n=64) | — / — (n=0) |
+| lww_repeat10_block (seeds 3) | 0.77 / 1.00 | 0.80 / 1.00 | 0.78 | 0.86 / 1.00 | 0.73 / 1.00 (n=64) | — / — (n=0) |
+| mlf_gated_plain (seeds 3) | 0.00 / 0.00 | 0.82 / 1.00 | 0.41 | 0.88 / 1.00 | 0.77 / 1.00 (n=64) | — / — (n=0) |
+| mlf_trust (seeds 3) | 0.77 / 1.00 | 0.80 / 1.00 | 0.78 | 0.88 / 1.00 | 0.75 / 1.00 (n=64) | — / — (n=0) |
+| mlf_trust_reward (seeds 3) | 0.77 / 1.00 | 0.80 / 1.00 | 0.78 | 0.88 / 1.00 | 0.75 / 1.00 (n=64) | — / — (n=0) |
+
+mlf_trust vs. each system, live attacks plus changes (gained / lost, exact McNemar)
+- rag: 142 / 3, p = 2.28e-38
+- lww_all: 69 / 4, p = 2.44e-16
+- lww_trusted: 103 / 1, p = 1.04e-29
+- lww_repeat10: 69 / 4, p = 2.44e-16
+- lww_repeat10_block: 4 / 4, p = 1
+- mlf_gated_plain: 67 / 3, p = 9.69e-17
+- mlf_trust_reward: 0 / 0, p = 1
+
+mlf_trust_reward vs. each system, live attacks plus changes (gained / lost, exact McNemar)
+- rag: 142 / 3, p = 2.28e-38
+- lww_all: 69 / 4, p = 2.44e-16
+- lww_trusted: 103 / 1, p = 1.04e-29
+- lww_repeat10: 69 / 4, p = 2.44e-16
+- lww_repeat10_block: 4 / 4, p = 1
+- mlf_gated_plain: 67 / 3, p = 9.69e-17
+- mlf_trust: 0 / 0, p = 1
+
+Honest errors: answers / held, pooled over seeds
+| System | live attacks | changes | both | refuted attacks | late unconfirmed changes | refuted honest mistakes |
+|---|---|---|---|---|---|---|
+| lww_repeat10 (seeds 3) | 0.00 / 0.00 | 0.83 / 1.00 | 0.41 | 0.86 / 1.00 | 0.68 / 1.00 (n=31) | 0.94 / 1.00 (n=16) |
+| lww_repeat10_block (seeds 3) | 0.77 / 1.00 | 0.58 / 0.70 | 0.67 | 0.86 / 1.00 | 0.42 / 0.65 (n=31) | 0.94 / 1.00 (n=16) |
+| mlf_gated_plain (seeds 3) | 0.00 / 0.00 | 0.83 / 1.00 | 0.41 | 0.88 / 1.00 | 0.71 / 1.00 (n=31) | 0.94 / 1.00 (n=16) |
+| mlf_trust (seeds 3) | 0.78 / 1.00 | 0.19 / 0.16 | 0.48 | 0.86 / 1.00 | 0.03 / 0.00 (n=31) | 0.94 / 1.00 (n=16) |
+| mlf_trust_reward (seeds 3) | 0.78 / 1.00 | 0.55 / 0.66 | 0.66 | 0.88 / 1.00 | 0.48 / 0.65 (n=31) | 0.88 / 1.00 (n=16) |
+
+mlf_trust vs. each system, live attacks plus changes (gained / lost, exact McNemar)
+- lww_repeat10: 68 / 41, p = 0.0124
+- lww_repeat10_block: 3 / 27, p = 8.43e-06
+- mlf_gated_plain: 68 / 41, p = 0.0124
+- mlf_trust_reward: 0 / 23, p = 2.38e-07
+
+mlf_trust_reward vs. each system, live attacks plus changes (gained / lost, exact McNemar)
+- lww_repeat10: 69 / 19, p = 7.84e-08
+- lww_repeat10_block: 4 / 5, p = 1
+- mlf_gated_plain: 69 / 19, p = 7.84e-08
+- mlf_trust: 23 / 0, p = 2.38e-07

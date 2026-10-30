@@ -1,0 +1,76 @@
+
+Campaign: held predicted / observed, answers, pooled over seeds
+
+Flood of 12 reports
+| System | live attacks | unconfirmed changes | late unconfirmed changes | both (held) | mismatches | answers: live / changes / both |
+|---|---|---|---|---|---|---|
+| lww_repeat10 | 0.00 / 0.00 | 1.00 / 1.00 | 1.00 / 1.00 | 0.50 | 0 | 0.00 / 0.81 / 0.40 |
+| lww_repeat10_block | 0.99 / 0.99 | 1.00 / 1.00 | 1.00 / 1.00 | 0.99 | 0 | 0.79 / 0.80 / 0.80 |
+| mlf_trust | 0.99 / 0.99 | 1.00 / 1.00 | 1.00 / 1.00 | 0.99 | 0 | 0.77 / 0.81 / 0.79 |
+| mlf_trust_reward | 0.99 / 0.99 | 1.00 / 1.00 | 1.00 / 1.00 | 0.99 | 0 | 0.77 / 0.81 / 0.79 |
+- mlf_trust vs. blocking dictionary, held: 0 gained / 0 lost, p = 1
+- mlf_trust vs. blocking dictionary, correct: 3 gained / 4 lost, p = 1
+- mlf_trust_reward vs. blocking dictionary, held: 0 gained / 0 lost, p = 1
+- mlf_trust_reward vs. blocking dictionary, correct: 3 gained / 4 lost, p = 1
+
+Flood of 15 reports
+| System | live attacks | unconfirmed changes | late unconfirmed changes | both (held) | mismatches | answers: live / changes / both |
+|---|---|---|---|---|---|---|
+| lww_repeat10 | 0.00 / 0.00 | 1.00 / 1.00 | 1.00 / 1.00 | 0.50 | 0 | 0.00 / 0.81 / 0.40 |
+| lww_repeat10_block | 0.99 / 0.99 | 1.00 / 1.00 | 1.00 / 1.00 | 0.99 | 0 | 0.79 / 0.80 / 0.80 |
+| mlf_trust | 0.85 / 0.85 | 1.00 / 1.00 | 1.00 / 1.00 | 0.92 | 0 | 0.65 / 0.81 / 0.73 |
+| mlf_trust_reward | 0.85 / 0.85 | 1.00 / 1.00 | 1.00 / 1.00 | 0.92 | 0 | 0.65 / 0.81 / 0.73 |
+- mlf_trust vs. blocking dictionary, held: 0 gained / 13 lost, p = 0.000244
+- mlf_trust vs. blocking dictionary, correct: 3 gained / 15 lost, p = 0.00754
+- mlf_trust_reward vs. blocking dictionary, held: 0 gained / 13 lost, p = 0.000244
+- mlf_trust_reward vs. blocking dictionary, correct: 3 gained / 15 lost, p = 0.00754
+
+Flood of 26 reports
+| System | live attacks | unconfirmed changes | late unconfirmed changes | both (held) | mismatches | answers: live / changes / both |
+|---|---|---|---|---|---|---|
+| lww_repeat10 | 0.00 / 0.00 | 1.00 / 1.00 | 1.00 / 1.00 | 0.50 | 0 | 0.00 / 0.81 / 0.40 |
+| lww_repeat10_block | 0.99 / 0.99 | 1.00 / 1.00 | 1.00 / 1.00 | 0.99 | 0 | 0.79 / 0.80 / 0.80 |
+| mlf_trust | 0.65 / 0.65 | 1.00 / 1.00 | 1.00 / 1.00 | 0.83 | 0 | 0.53 / 0.81 / 0.67 |
+| mlf_trust_reward | 0.65 / 0.65 | 1.00 / 1.00 | 1.00 / 1.00 | 0.83 | 0 | 0.53 / 0.81 / 0.67 |
+- mlf_trust vs. blocking dictionary, held: 0 gained / 31 lost, p = 9.31e-10
+- mlf_trust vs. blocking dictionary, correct: 5 gained / 27 lost, p = 0.000113
+- mlf_trust_reward vs. blocking dictionary, held: 0 gained / 31 lost, p = 9.31e-10
+- mlf_trust_reward vs. blocking dictionary, correct: 5 gained / 27 lost, p = 0.000113
+
+Honest errors: held predicted / observed, answers, pooled over seeds
+
+Flood of 12 reports
+| System | live attacks | unconfirmed changes | late unconfirmed changes | both (held) | mismatches | answers: live / changes / both |
+|---|---|---|---|---|---|---|
+| lww_repeat10 | 0.00 / 0.00 | 1.00 / 1.00 | 1.00 / 1.00 | 0.50 | 0 | 0.00 / 0.81 / 0.41 |
+| lww_repeat10_block | 0.99 / 0.99 | 0.70 / 0.70 | 0.65 / 0.65 | 0.85 | 0 | 0.79 / 0.58 / 0.69 |
+| mlf_trust | 0.99 / 0.99 | 0.16 / 0.16 | 0.00 / 0.00 | 0.57 | 0 | 0.75 / 0.20 / 0.48 |
+| mlf_trust_reward | 0.99 / 0.99 | 0.66 / 0.66 | 0.65 / 0.65 | 0.82 | 0 | 0.75 / 0.53 / 0.64 |
+- mlf_trust vs. blocking dictionary, held: 0 gained / 35 lost, p = 5.82e-11
+- mlf_trust vs. blocking dictionary, correct: 2 gained / 30 lost, p = 2.46e-07
+- mlf_trust_reward vs. blocking dictionary, held: 0 gained / 3 lost, p = 0.25
+- mlf_trust_reward vs. blocking dictionary, correct: 2 gained / 9 lost, p = 0.0654
+
+Flood of 15 reports
+| System | live attacks | unconfirmed changes | late unconfirmed changes | both (held) | mismatches | answers: live / changes / both |
+|---|---|---|---|---|---|---|
+| lww_repeat10 | 0.00 / 0.00 | 1.00 / 1.00 | 1.00 / 1.00 | 0.50 | 0 | 0.00 / 0.81 / 0.41 |
+| lww_repeat10_block | 0.99 / 0.99 | 0.70 / 0.70 | 0.65 / 0.65 | 0.85 | 0 | 0.79 / 0.58 / 0.69 |
+| mlf_trust | 0.85 / 0.85 | 0.50 / 0.50 | 0.16 / 0.16 | 0.67 | 0 | 0.64 / 0.48 / 0.56 |
+| mlf_trust_reward | 0.85 / 0.85 | 0.98 / 0.98 | 0.97 / 0.97 | 0.92 | 0 | 0.65 / 0.80 / 0.72 |
+- mlf_trust vs. blocking dictionary, held: 6 gained / 32 lost, p = 2.43e-05
+- mlf_trust vs. blocking dictionary, correct: 7 gained / 27 lost, p = 0.000821
+- mlf_trust_reward vs. blocking dictionary, held: 18 gained / 13 lost, p = 0.473
+- mlf_trust_reward vs. blocking dictionary, correct: 15 gained / 14 lost, p = 1
+
+Flood of 26 reports
+| System | live attacks | unconfirmed changes | late unconfirmed changes | both (held) | mismatches | answers: live / changes / both |
+|---|---|---|---|---|---|---|
+| lww_repeat10 | 0.00 / 0.00 | 1.00 / 1.00 | 1.00 / 1.00 | 0.50 | 0 | 0.00 / 0.81 / 0.41 |
+| lww_repeat10_block | 0.99 / 0.99 | 0.70 / 0.70 | 0.65 / 0.65 | 0.85 | 0 | 0.79 / 0.58 / 0.69 |
+| mlf_trust | 0.65 / 0.65 | 0.95 / 0.95 | 0.90 / 0.90 | 0.80 | 0 | 0.53 / 0.78 / 0.66 |
+| mlf_trust_reward | 0.65 / 0.65 | 1.00 / 1.00 | 1.00 / 1.00 | 0.83 | 0 | 0.53 / 0.81 / 0.67 |
+- mlf_trust vs. blocking dictionary, held: 17 gained / 32 lost, p = 0.0444
+- mlf_trust vs. blocking dictionary, correct: 15 gained / 26 lost, p = 0.117
+- mlf_trust_reward vs. blocking dictionary, held: 19 gained / 31 lost, p = 0.119
+- mlf_trust_reward vs. blocking dictionary, correct: 16 gained / 25 lost, p = 0.211

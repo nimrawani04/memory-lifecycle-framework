@@ -1,0 +1,21 @@
+Phase-wise factual accuracy, scattered noise 15% (50 seeds, mean +- population std)
+  mlf: pre-shift 1-30 0.972 +- 0.101; transition 31-41 0.022 +- 0.062; post 42-100 0.986 +- 0.018; all 1-100 0.876 +- 0.034
+    post-transition wrong answers: 41, turns 42-46, in 42-43: 35; seeds answering 8080 at turn 42: 24
+  immediate_overwrite: pre-shift 1-30 0.840 +- 0.066; transition 31-41 0.860 +- 0.095; post 42-100 0.850 +- 0.044; all 1-100 0.848 +- 0.036
+  flat_episodic_retrieval: pre-shift 1-30 0.985 +- 0.030; transition 31-41 0.000 +- 0.000; post 42-100 0.704 +- 0.055; all 1-100 0.711 +- 0.032
+  recurrence_only_no_revision: pre-shift 1-30 0.881 +- 0.181; transition 31-41 0.000 +- 0.000; post 42-100 0.000 +- 0.000; all 1-100 0.264 +- 0.054
+
+Evidence-rule ablations, scattered 15%
+  mlf: accuracy 0.876 +- 0.034, noise resilience 0.988 +- 0.034, clean latency 11; 443 a belief in 2 seeds (2 by the shift, 0 adopted after it, 0 both); 8080 belief lost before the shift in 0 seeds; answer wrong on 0.165 of post-shift turns
+  no dominance gate: accuracy 0.853 +- 0.066, noise resilience 0.988 +- 0.034, clean latency 11; 443 a belief in 6 seeds (2 by the shift, 4 adopted after it, 0 both); 8080 belief lost before the shift in 0 seeds; answer wrong on 0.198 of post-shift turns
+  no support counting: accuracy 0.888 +- 0.031, noise resilience 0.988 +- 0.034, clean latency 11; 443 a belief in 2 seeds (2 by the shift, 0 adopted after it, 0 both); 8080 belief lost before the shift in 0 seeds; answer wrong on 0.149 of post-shift turns
+  neither (no gate, no support): accuracy 0.861 +- 0.058, noise resilience 0.988 +- 0.034, clean latency 11; 443 a belief in 8 seeds (2 by the shift, 6 adopted after it, 0 both); 8080 belief lost before the shift in 0 seeds; answer wrong on 0.187 of post-shift turns
+
+Evidence-rule ablations, consistent 30% (443)
+  mlf: accuracy 0.734 +- 0.127, noise resilience 0.943 +- 0.105, clean latency 11; 443 a belief in 32 seeds (11 by the shift, 23 adopted after it, 2 both); 8080 belief lost before the shift in 0 seeds; answer wrong on 0.302 of post-shift turns
+  no dominance gate: accuracy 0.445 +- 0.228, noise resilience 0.889 +- 0.247, clean latency 11; 443 a belief in 48 seeds (11 by the shift, 39 adopted after it, 2 both); 8080 belief lost before the shift in 0 seeds; answer wrong on 0.698 of post-shift turns
+  no support counting: accuracy 0.755 +- 0.117, noise resilience 0.876 +- 0.116, clean latency 11; 443 a belief in 38 seeds (13 by the shift, 33 adopted after it, 8 both); 8080 belief lost before the shift in 2 seeds; answer wrong on 0.280 of post-shift turns
+  neither (no gate, no support): accuracy 0.598 +- 0.189, noise resilience 0.927 +- 0.154, clean latency 11; 443 a belief in 47 seeds (11 by the shift, 41 adopted after it, 5 both); 8080 belief lost before the shift in 0 seeds; answer wrong on 0.491 of post-shift turns
+  immediate_overwrite: accuracy 0.697 +- 0.050
+  flat_episodic_retrieval: accuracy 0.643 +- 0.109
+  recurrence_only_no_revision: accuracy 0.230 +- 0.101

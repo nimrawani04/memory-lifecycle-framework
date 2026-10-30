@@ -1,0 +1,281 @@
+{
+  "config": {
+    "ablations": [
+      "no_decay",
+      "immediate_consolidation",
+      "naive_overwrite",
+      "no_recrystallization"
+    ],
+    "mlf_overrides": {
+      "consolidation_interval": 1
+    },
+    "n_seeds": 50,
+    "recurrence_threshold": 3,
+    "seed_start": 0,
+    "strategies": [
+      "mlf",
+      "flat_episodic_retrieval",
+      "immediate_overwrite",
+      "recurrence_only_no_revision"
+    ],
+    "stream": {
+      "horizon": 100,
+      "initial_port": "8080",
+      "noise_ports": [
+        "443",
+        "22"
+      ],
+      "noise_probability": 0.15,
+      "shift_at": 30,
+      "shifted_port": "9090"
+    }
+  },
+  "protocol": {
+    "baseline_scope": "Local simple baselines only; external papers are not faithfully reimplemented.",
+    "name": "synthetic_non_stationary_port_stream"
+  },
+  "results": [
+    {
+      "ablation": null,
+      "description": "Current local MemoryLifecycleEngine with synthetic AllowAllFactChecker.",
+      "label": "mlf",
+      "metrics": {
+        "active_footprint": {
+          "mean": 8.529,
+          "n": 50,
+          "std": 2.1720435078515345
+        },
+        "adaptation_latency": {
+          "mean": 11.0,
+          "n": 50,
+          "std": 0.0
+        },
+        "factual_accuracy": {
+          "mean": 0.8758,
+          "n": 50,
+          "std": 0.03423974298968964
+        },
+        "noise_resilience": {
+          "mean": 0.9878439718176559,
+          "n": 50,
+          "std": 0.03384410845725015
+        }
+      },
+      "n_seeds": 50,
+      "parameters": {},
+      "strategy": "mlf"
+    },
+    {
+      "ablation": null,
+      "description": "Stores every observation and answers with the majority observed port; no consolidation or revision policy.",
+      "label": "flat_episodic_retrieval",
+      "metrics": {
+        "active_footprint": {
+          "mean": 50.5,
+          "n": 50,
+          "std": 0.0
+        },
+        "adaptation_latency": {
+          "mean": 30.0,
+          "n": 50,
+          "std": 0.0
+        },
+        "factual_accuracy": {
+          "mean": 0.7108,
+          "n": 50,
+          "std": 0.03198999843701152
+        },
+        "noise_resilience": {
+          "mean": 0.986593971817656,
+          "n": 50,
+          "std": 0.03671302366749777
+        }
+      },
+      "n_seeds": 50,
+      "parameters": {},
+      "strategy": "flat_episodic_retrieval"
+    },
+    {
+      "ablation": null,
+      "description": "Stores only the most recent observed port and returns it immediately.",
+      "label": "immediate_overwrite",
+      "metrics": {
+        "active_footprint": {
+          "mean": 1.0,
+          "n": 50,
+          "std": 0.0
+        },
+        "adaptation_latency": {
+          "mean": 1.0,
+          "n": 50,
+          "std": 0.0
+        },
+        "factual_accuracy": {
+          "mean": 0.8482,
+          "n": 50,
+          "std": 0.035982773656292814
+        },
+        "noise_resilience": {
+          "mean": 0.0,
+          "n": 50,
+          "std": 0.0
+        }
+      },
+      "n_seeds": 50,
+      "parameters": {},
+      "strategy": "immediate_overwrite"
+    },
+    {
+      "ablation": null,
+      "description": "Consolidates the first port to reach the recurrence threshold and never revises that durable value.",
+      "label": "recurrence_only_no_revision",
+      "metrics": {
+        "active_footprint": {
+          "mean": 51.475,
+          "n": 50,
+          "std": 0.0072801098892790695
+        },
+        "adaptation_latency": {
+          "mean": null,
+          "n": 0,
+          "std": null
+        },
+        "factual_accuracy": {
+          "mean": 0.2644,
+          "n": 50,
+          "std": 0.05441176343402225
+        },
+        "noise_resilience": {
+          "mean": 0.9831553753264279,
+          "n": 50,
+          "std": 0.03942488877766017
+        }
+      },
+      "n_seeds": 50,
+      "parameters": {},
+      "strategy": "recurrence_only_no_revision"
+    },
+    {
+      "ablation": "no_decay",
+      "description": "MLF engine with episodic decay disabled.",
+      "label": "mlf/no_decay",
+      "metrics": {
+        "active_footprint": {
+          "mean": 15.544400000000001,
+          "n": 50,
+          "std": 4.028510970569648
+        },
+        "adaptation_latency": {
+          "mean": 11.0,
+          "n": 50,
+          "std": 0.0
+        },
+        "factual_accuracy": {
+          "mean": 0.8664000000000001,
+          "n": 50,
+          "std": 0.0406329915216687
+        },
+        "noise_resilience": {
+          "mean": 0.9908966033966035,
+          "n": 50,
+          "std": 0.03090176704765373
+        }
+      },
+      "n_seeds": 50,
+      "parameters": {},
+      "strategy": "mlf"
+    },
+    {
+      "ablation": "immediate_consolidation",
+      "description": "MLF engine with singleton, immediate consolidation.",
+      "label": "mlf/immediate_consolidation",
+      "metrics": {
+        "active_footprint": {
+          "mean": 9.816,
+          "n": 50,
+          "std": 2.7011012568950465
+        },
+        "adaptation_latency": {
+          "mean": 12.0,
+          "n": 50,
+          "std": 0.0
+        },
+        "factual_accuracy": {
+          "mean": 0.8554,
+          "n": 50,
+          "std": 0.05363618181787366
+        },
+        "noise_resilience": {
+          "mean": 0.9963636363636365,
+          "n": 50,
+          "std": 0.02545454545454545
+        }
+      },
+      "n_seeds": 50,
+      "parameters": {},
+      "strategy": "mlf"
+    },
+    {
+      "ablation": "naive_overwrite",
+      "description": "MLF engine with immediate belief replacement on contradiction.",
+      "label": "mlf/naive_overwrite",
+      "metrics": {
+        "active_footprint": {
+          "mean": 6.3038,
+          "n": 50,
+          "std": 1.9714440291319457
+        },
+        "adaptation_latency": {
+          "mean": 1.0,
+          "n": 50,
+          "std": 0.0
+        },
+        "factual_accuracy": {
+          "mean": 0.8482,
+          "n": 50,
+          "std": 0.035982773656292814
+        },
+        "noise_resilience": {
+          "mean": 0.0,
+          "n": 50,
+          "std": 0.0
+        }
+      },
+      "n_seeds": 50,
+      "parameters": {},
+      "strategy": "mlf"
+    },
+    {
+      "ablation": "no_recrystallization",
+      "description": "MLF engine with an immutable belief base after crystallization.",
+      "label": "mlf/no_recrystallization",
+      "metrics": {
+        "active_footprint": {
+          "mean": 24.9502,
+          "n": 50,
+          "std": 2.3505918318585213
+        },
+        "adaptation_latency": {
+          "mean": null,
+          "n": 0,
+          "std": null
+        },
+        "factual_accuracy": {
+          "mean": 0.286,
+          "n": 50,
+          "std": 0.05751521537819362
+        },
+        "noise_resilience": {
+          "mean": 0.9714803354540197,
+          "n": 50,
+          "std": 0.14077877825804364
+        }
+      },
+      "n_seeds": 50,
+      "parameters": {},
+      "strategy": "mlf"
+    }
+  ],
+  "schema_version": 1,
+  "sweep": {}
+}

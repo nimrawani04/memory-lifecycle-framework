@@ -1,0 +1,6 @@
+system,n,accuracy,std_err,context_tokens,memories,facts_ingested,beliefs_formed,beliefs_superseded,beliefs_retired
+mem0,78,0.744,0.049,230,19.24,,,,
+full_context,78,0.718,0.051,6989,,,,,
+rag,78,0.705,0.052,359,,,,,
+mlf,78,0.628,0.055,126,,12.33,0.71,0.0,0.0
+mlf_trusted,78,0.487,0.057,122,,12.33,11.58,5.56,5.56
