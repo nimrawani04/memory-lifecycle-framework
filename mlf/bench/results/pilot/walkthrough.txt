@@ -1,0 +1,16 @@
+Dynamic update: server port 8080 -> 9090
+t=01 episodes=01 beliefs=00 conflicts=[] confidence=[]
+t=02 episodes=00 beliefs=01 conflicts=[] confidence=[0.891]
+t=03 episodes=01 beliefs=01 conflicts=['dynamic_update'] confidence=[0.784]
+t=04 episodes=02 beliefs=01 conflicts=['dynamic_update'] confidence=[0.643]
+t=05 episodes=03 beliefs=01 conflicts=['dynamic_update'] confidence=[0.504]
+t=06 episodes=04 beliefs=01 conflicts=['dynamic_update'] confidence=[0.383]
+t=07 episodes=00 beliefs=01 conflicts=['dynamic_update'] confidence=[0.92]
+
+Conditional retrieval: morning beverage
+t=08 episodes=01 beliefs=01 conflicts=[] confidence=[0.919]
+t=09 episodes=00 beliefs=02 conflicts=[] confidence=[0.918, 0.891]
+[RetrievedMemory(memory_id='09ea952e-f56a-4d3e-ae06-92deb10289f0', kind='belief', content='user beverage tea (time=morning)', score=0.9078433669336797, confidence=0.8913734677347187, claim=Claim(subject='user', predicate='beverage', value='tea', valid_from=None, valid_until=None, conditions=(('time', 'morning'),), source=None), status='active')]
+
+Snapshot
+{'time': 9, 'user_id': 'demo-user', 'active_episodes': 0, 'active_beliefs': 2, 'archive_records': 10, 'beliefs': [{'id': '1792b46b-9530-456e-a054-a1d3c9130a69', 'content': 'server port 9090 [from 10]', 'confidence': 0.9178188493396684, 'status': 'active', 'evidence_count': 5}, {'id': '09ea952e-f56a-4d3e-ae06-92deb10289f0', 'content': 'user beverage tea (time=morning)', 'confidence': 0.8913734677347187, 'status': 'active', 'evidence_count': 2}]}

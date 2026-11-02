@@ -1,0 +1,39 @@
+blacklist (i) held live (at) + held unconf (ch) = 0.112 + 0.889 = 1.001 | (ii) attacks 3.543 vs eps/(1-eps)*changes 3.552
+          (iii) alpha=0.3: max over rounds of gap - bound = +0.003 (must be <= ~0)
+          (iii) alpha=1.0: max over rounds of gap - bound = +0.002 (must be <= ~0)
+mlf_r1    (i) held live (at) + held unconf (ch) = 0.328 + 0.675 = 1.004 | (ii) attacks 2.690 vs eps/(1-eps)*changes 2.702
+          (iii) alpha=0.3: max over rounds of gap - bound = +0.000 (must be <= ~0)
+          (iii) alpha=1.0: max over rounds of gap - bound = +0.000 (must be <= ~0)
+mlf_r2    (i) held live (at) + held unconf (ch) = 0.015 + 0.985 = 1.000 | (ii) attacks 3.939 vs eps/(1-eps)*changes 3.939
+          (iii) alpha=0.3: max over rounds of gap - bound = +0.000 (must be <= ~0)
+          (iii) alpha=1.0: max over rounds of gap - bound = +0.000 (must be <= ~0)
+ratio     (i) held live (at) + held unconf (ch) = 0.003 + 0.997 = 0.999 | (ii) attacks 3.993 vs eps/(1-eps)*changes 3.986
+          (iii) alpha=0.3: max over rounds of gap - bound = +0.000 (must be <= ~0)
+          (iii) alpha=1.0: max over rounds of gap - bound = +0.000 (must be <= ~0)
+(iv) lam=1.0: exact optimum of C - lam A = 29.927; blacklist 22.761, mlf_r1 20.921, mlf_r2 25.353, ratio 25.878, record 29.858
+(iv) lam=3.0: exact optimum of C - lam A = 23.885; blacklist 4.343, mlf_r1 14.258, mlf_r2 5.212, ratio 5.855, record 23.854
+(v) m= 0: uncapped record rule 1.66 attacks (bound >= 0.00); capped 1.66; MLF r=2 3.33
+(v) m= 2: uncapped record rule 3.35 attacks (bound >= 1.90); capped 1.67; MLF r=2 3.35
+(v) m=10: uncapped record rule 10.19 attacks (bound >= 9.52); capped 1.67; MLF r=2 3.34
+(vi) sum_t exp(-2 t^(1/3)) = 0.582 (theorem: <= 3/4)
+(vi) honest channel: 0.000 floods rejected over 3000 rounds (<= 3/4); true adopted 2701 (>= 2699)
+(vi) attacker that watches memory: 643.7 attacks adopted (theorem: <= 648.3)
+(vi) attacker that banks 1000 rounds: 334.1 attacks adopted (theorem: <= 648.3)
+(vi) attacker that matches honest rate: 299.3 attacks adopted (theorem: <= 648.3)
+(vi) attacker that attacks at rate 0.3: 178.5 attacks adopted (theorem: <= 648.3)
+(vii) honest drift 0.944 > 0, f* = 0.488 > eps = 0.1; attacker of rate f = 0.294:
+      record rule: 880 attacks adopted of 882, share of floods rejected 0.00
+      rate rule: 201 attacks adopted of 882, share of floods rejected 0.77
+(viii) slack sqrt(t ln(t+1)): H <= 0.065 (proposition: <= pi^2/6 - 1 = 0.645)
+       over 3000 rounds: attacker that watches memory 557.7 attacks adopted (bound 560.0, t^(2/3) slack bound 648.3); honest floods rejected 0.090
+       slack sigma sqrt(2 t ln t) - 1: partial sums of H 7.01 to t = 100, 8.36 to t = 1000, 8.74 to t = 4000 (proposition: diverges, like sqrt(ln t))
+(ix) lower bound on attacks minus eps l, over sqrt(l ln l), for h = pi^2/6 - 1, a = 0.388 and the cap M = l^0.55: 0.256 at l = 1000, 0.280 at l = 10000, 0.291 at l = 100000 (theorem: tends to 1/sqrt(I) = 0.396)
+     rate rule (slack sqrt(t ln(t+1))) against the capped attacker over 3000 rounds: 348.8 attacks adopted (theorem: >= 348.6; eps l = 300); its floods rejected 0.09 (proof: <= (f/eps) M h = 6.40)
+(x) slack sigma sqrt(3 t ln t): H <= 1.43 (finite; Bernstein terms <= t^-1.25 from t = 1025)
+(xi) e = 0 < eps (slack t^(2/3)): honest channel has 5452 of 10000 floods rejected (the threshold falls below the honest rate near round 4600)
+     e = 0.2 > eps: attacker of rate 0.15 has 449 attacks adopted (f l = 450, eps l = 300)
+(xii) refutations up to 20 rounds late: attacker that watches memory 563.0 attacks adopted (bound 593.3; on time 557.7)
+(xiii) slack sigma sqrt(3 t ln t) to the end: honest floods rejected in 3000 rounds 0.93; attacker that watches the memory 406.4, one that also plans for the window 405.7 (bound 407.9)
+       slack sigma sqrt(3 t ln t) with the final window: honest floods rejected in 3000 rounds 1.06; attacker that watches the memory 374.9, one that also plans for the window 374.9 (bound 376.8)
+       window of 312 rounds; constants: sigma/rho = 0.396 = 1/sqrt(I) = 0.396; sigma sqrt(1 + d)/rho = 0.485, sigma sqrt(2 (1 + d))/rho = 0.686
+all checks passed

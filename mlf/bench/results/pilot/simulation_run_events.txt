@@ -1,0 +1,4 @@
+turn 2 belief_crystallized {'score': 0.7142857142857143, 'confidence': 0.8913734677347187}
+turn 43 belief_revised {'before': 0.3535932380341206, 'after': 0.33237764375207335, 'conflict_type': 'dynamic_update', 'evidence_weight': 0.5, 'support_count': 0}
+turn 43 belief_retired {'reason': 'recrystallized'}
+turn 43 belief_crystallized {'score': 0.8449171950504109, 'confidence': 0.9341261135746805}

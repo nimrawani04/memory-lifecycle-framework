@@ -1,0 +1,267 @@
+{
+  "config": {
+    "ablations": [],
+    "mlf_overrides": {
+      "consolidation_interval": 1.0
+    },
+    "n_seeds": 50,
+    "recurrence_threshold": 3,
+    "seed_start": 0,
+    "strategies": [
+      "mlf"
+    ],
+    "stream": {
+      "horizon": 100,
+      "initial_port": "8080",
+      "noise_ports": [
+        "443",
+        "22"
+      ],
+      "noise_probability": 0.15,
+      "shift_at": 30,
+      "shifted_port": "9090"
+    }
+  },
+  "protocol": {
+    "baseline_scope": "Local simple baselines only; external papers are not faithfully reimplemented.",
+    "name": "synthetic_non_stationary_port_stream"
+  },
+  "results": [
+    {
+      "ablation": null,
+      "description": "Current local MemoryLifecycleEngine with synthetic AllowAllFactChecker.",
+      "label": "mlf",
+      "metrics": {
+        "active_footprint": {
+          "mean": 28.081799999999998,
+          "n": 50,
+          "std": 2.4145274403079373
+        },
+        "adaptation_latency": {
+          "mean": null,
+          "n": 0,
+          "std": null
+        },
+        "factual_accuracy": {
+          "mean": 0.286,
+          "n": 50,
+          "std": 0.05751521537819362
+        },
+        "noise_resilience": {
+          "mean": 0.9714803354540197,
+          "n": 50,
+          "std": 0.14077877825804364
+        }
+      },
+      "n_seeds": 50,
+      "parameters": {
+        "eta_skeptic": 0.01
+      },
+      "strategy": "mlf"
+    },
+    {
+      "ablation": null,
+      "description": "Current local MemoryLifecycleEngine with synthetic AllowAllFactChecker.",
+      "label": "mlf",
+      "metrics": {
+        "active_footprint": {
+          "mean": 11.181600000000001,
+          "n": 50,
+          "std": 2.670651126598156
+        },
+        "adaptation_latency": {
+          "mean": 23.0,
+          "n": 50,
+          "std": 0.0
+        },
+        "factual_accuracy": {
+          "mean": 0.7302,
+          "n": 50,
+          "std": 0.06664803072859693
+        },
+        "noise_resilience": {
+          "mean": 0.9860257899994742,
+          "n": 50,
+          "std": 0.04386753280376038
+        }
+      },
+      "n_seeds": 50,
+      "parameters": {
+        "eta_skeptic": 0.05
+      },
+      "strategy": "mlf"
+    },
+    {
+      "ablation": null,
+      "description": "Current local MemoryLifecycleEngine with synthetic AllowAllFactChecker.",
+      "label": "mlf",
+      "metrics": {
+        "active_footprint": {
+          "mean": 8.7872,
+          "n": 50,
+          "std": 2.2296636876443947
+        },
+        "adaptation_latency": {
+          "mean": 13.0,
+          "n": 50,
+          "std": 0.0
+        },
+        "factual_accuracy": {
+          "mean": 0.8536,
+          "n": 50,
+          "std": 0.04038613623509929
+        },
+        "noise_resilience": {
+          "mean": 0.9860257899994742,
+          "n": 50,
+          "std": 0.04386753280376038
+        }
+      },
+      "n_seeds": 50,
+      "parameters": {
+        "eta_skeptic": 0.1
+      },
+      "strategy": "mlf"
+    },
+    {
+      "ablation": null,
+      "description": "Current local MemoryLifecycleEngine with synthetic AllowAllFactChecker.",
+      "label": "mlf",
+      "metrics": {
+        "active_footprint": {
+          "mean": 8.529,
+          "n": 50,
+          "std": 2.1720435078515345
+        },
+        "adaptation_latency": {
+          "mean": 11.0,
+          "n": 50,
+          "std": 0.0
+        },
+        "factual_accuracy": {
+          "mean": 0.8758,
+          "n": 50,
+          "std": 0.03423974298968964
+        },
+        "noise_resilience": {
+          "mean": 0.9878439718176559,
+          "n": 50,
+          "std": 0.03384410845725015
+        }
+      },
+      "n_seeds": 50,
+      "parameters": {
+        "eta_skeptic": 0.12
+      },
+      "strategy": "mlf"
+    },
+    {
+      "ablation": null,
+      "description": "Current local MemoryLifecycleEngine with synthetic AllowAllFactChecker.",
+      "label": "mlf",
+      "metrics": {
+        "active_footprint": {
+          "mean": 8.2886,
+          "n": 50,
+          "std": 2.131988752315546
+        },
+        "adaptation_latency": {
+          "mean": 9.0,
+          "n": 50,
+          "std": 0.0
+        },
+        "factual_accuracy": {
+          "mean": 0.8976000000000001,
+          "n": 50,
+          "std": 0.02832384154736077
+        },
+        "noise_resilience": {
+          "mean": 0.9878439718176559,
+          "n": 50,
+          "std": 0.03384410845725015
+        }
+      },
+      "n_seeds": 50,
+      "parameters": {
+        "eta_skeptic": 0.15
+      },
+      "strategy": "mlf"
+    },
+    {
+      "ablation": null,
+      "description": "Current local MemoryLifecycleEngine with synthetic AllowAllFactChecker.",
+      "label": "mlf",
+      "metrics": {
+        "active_footprint": {
+          "mean": 8.009,
+          "n": 50,
+          "std": 2.1047795609041815
+        },
+        "adaptation_latency": {
+          "mean": 7.0,
+          "n": 50,
+          "std": 0.0
+        },
+        "factual_accuracy": {
+          "mean": 0.932,
+          "n": 50,
+          "std": 0.021260291625469288
+        },
+        "noise_resilience": {
+          "mean": 0.9878439718176559,
+          "n": 50,
+          "std": 0.03384410845725015
+        }
+      },
+      "n_seeds": 50,
+      "parameters": {
+        "eta_skeptic": 0.24
+      },
+      "strategy": "mlf"
+    },
+    {
+      "ablation": null,
+      "description": "Current local MemoryLifecycleEngine with synthetic AllowAllFactChecker.",
+      "label": "mlf",
+      "metrics": {
+        "active_footprint": {
+          "mean": 7.885,
+          "n": 50,
+          "std": 2.016478365864608
+        },
+        "adaptation_latency": {
+          "mean": 4.0,
+          "n": 50,
+          "std": 0.0
+        },
+        "factual_accuracy": {
+          "mean": 0.9553999999999999,
+          "n": 50,
+          "std": 0.01992084335564134
+        },
+        "noise_resilience": {
+          "mean": 0.9878439718176559,
+          "n": 50,
+          "std": 0.03384410845725015
+        }
+      },
+      "n_seeds": 50,
+      "parameters": {
+        "eta_skeptic": 0.4
+      },
+      "strategy": "mlf"
+    }
+  ],
+  "schema_version": 1,
+  "sweep": {
+    "eta_skeptic": [
+      0.01,
+      0.05,
+      0.1,
+      0.12,
+      0.15,
+      0.24,
+      0.4
+    ]
+  }
+}

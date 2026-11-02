@@ -1,0 +1,12 @@
+{
+  "subject": "server",
+  "predicate": "port",
+  "value": "8080",
+  "status": "supported",
+  "source": "operations-db",
+  "score": 1.0,
+  "valid_from": 0,
+  "conditions": {
+    "environment": "production"
+  }
+}

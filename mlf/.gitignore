@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+*.sqlite3
+*.sqlite
+*.db
+.venv
+
+# benchmark inputs and build outputs (re-downloaded / regenerated)
+bench/data/longmemeval_oracle.json
+bench/kaggle/mlf_code.zip
+bench/data/mab_conflict_resolution.parquet
