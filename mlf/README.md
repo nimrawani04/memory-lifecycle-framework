@@ -1,7 +1,9 @@
 # Memory Lifecycle Framework Engine
 
 This directory contains the executable research implementation of the Memory
-Lifecycle Framework described in `../main.tex`.
+Lifecycle Framework described in `../main.tex`. The paper's experiments on
+language models are in `bench/`, with their results in `bench/results/`;
+[DOCUMENTATION.md](../DOCUMENTATION.md) explains them in plain words.
 
 The engine is deliberately deterministic and dependency-free for reproducible
 local research. It includes a local SQLite-backed dashboard, a semantic
@@ -178,11 +180,10 @@ python -m mlf.evaluation `
   --no-seed-results
 ```
 
-The anti-paraphrase gate is configurable through `MLFConfig`. For a deployment
-profile matching the paper's recommended semantic variance floor, use
-`--mlf-param theta_variance_floor=0.05`. The default remains `0.0` for
-backward-compatible deterministic repeated-claim tests; production profiles
-should enable the non-zero floor and supply a semantic embedding adapter.
+The anti-paraphrase gate is configurable through `MLFConfig`, for example with
+`--mlf-param theta_variance_floor=0.05`. It is off by default (`0.0`) and in
+every experiment of the paper; a positive floor must be calibrated for the
+embedding model in use.
 
 ## Run the graphical dashboard
 
@@ -260,9 +261,10 @@ trusted database, tool API, or document-grounded verifier.
 
 ## Final-build boundary
 
-This build includes the complete local lifecycle policy and reproducible
-synthetic evaluation path. It does not pretend to provide results from live
-LLM agents or external benchmarks without their datasets and credentials.
+The `mlf` package includes the complete local lifecycle policy and a
+reproducible synthetic evaluation path. The evaluations with language models
+(FactConsolidation, CounterFact, LongMemEval and an agent pilot) are separate
+scripts in `bench/`.
 The following interfaces remain intentionally replaceable:
 
 - `Embedder` for dense production embeddings
@@ -272,9 +274,7 @@ The following interfaces remain intentionally replaceable:
 - `mlf.benchmark` for dataset-specific benchmark loading and answer policies
 
 The local evaluation baselines are implementation references for regression
-testing, not reproductions of the cited papers. LoCoMo, MemoryAgentBench, and
-live API evaluation should be connected through separate benchmark adapters
-before reporting empirical claims.
+testing, not reproductions of the cited papers. LoCoMo has not been evaluated.
 
 ## Design boundary
 
