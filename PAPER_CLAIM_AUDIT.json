@@ -1,0 +1,92 @@
+{
+  "audit_skill": "paper-claim-audit",
+  "verdict": "FAIL",
+  "reason_code": "claim_mismatch",
+  "summary": "Run13, a self-audit by Claude because Codex was unavailable: no number mismatches found; 9 wording findings Y01-Y09, fixed in the text after the audit and not independently reviewed. X18 and X19 of run12 stay unverifiable. PDF and arXiv zip rebuilt.",
+  "audited_input_hashes": {
+    "main.tex": "sha256:cd205a29a5445bee8363f2db3d43671c7f2520832a3050379d7a2d09a9261023"
+  },
+  "trace_path": ".aris/traces/paper-claim-audit/2026-12-24_run13/",
+  "previous_runs": {
+    "run08": "FAIL, 15 findings; X01-X13 fixed",
+    "run09": "ERROR usage limit",
+    "run10": "ERROR no final answer",
+    "run11": "ERROR usage limit",
+    "run12": "FAIL, X01-X19; X01-X16 fixed (X03, X10, X15 finished in run13)"
+  },
+  "thread_id": "none (in-session self-audit)",
+  "reviewer_model": "claude-opus-5-6",
+  "reviewer_reasoning": "not recorded",
+  "generated_at": "2026-12-24",
+  "details": {
+    "mismatches": [
+      {
+        "id": "Y01",
+        "status": "scope_overclaim",
+        "issue": "Abstract and introduction: per-key policies \"at most 0.44\" (run 12's X03, partly fixed). Other FactConsolidation arms reach 0.46-0.48",
+        "fix": "Scoped to the main campaign; introduction states 0.48"
+      },
+      {
+        "id": "Y02",
+        "status": "scope_overclaim",
+        "issue": "Conclusion: \"the theory's predictions held\", though several pre-registered numerical predictions failed",
+        "fix": "States what held and that some failed"
+      },
+      {
+        "id": "Y03",
+        "status": "scope_overclaim",
+        "issue": "Conclusion: record bound given without its conditions (X05)",
+        "fix": "Conditions added"
+      },
+      {
+        "id": "Y04",
+        "status": "scope_overclaim",
+        "issue": "App. by-question: matched rate rule \"loses to the blacklist\" (X10); significant on live attacks only",
+        "fix": "\"on live attacks\""
+      },
+      {
+        "id": "Y05",
+        "status": "unsupported_claim",
+        "issue": "App. Llama reruns: \"that one reply capped\" (X15); a call type was capped",
+        "fix": "\"relation-pick replies\""
+      },
+      {
+        "id": "Y06",
+        "status": "scope_overclaim",
+        "issue": "\"every campaign\" had its design written first and is in the commitment table; the first simulations are missing, and PLAN.md says their predictions were not committed before the runs",
+        "fix": "Scoped to the pipeline; disclosed in the appendix"
+      },
+      {
+        "id": "Y07",
+        "status": "config_mismatch",
+        "issue": "Algorithm phase 7: collection after T_garbage steps below theta_garbage. The engine counts steps in doubt (engine.py, `_garbage_collect`)",
+        "fix": "Matches the engine; \"at most T_garbage steps later\" in App. footprint"
+      },
+      {
+        "id": "Y08",
+        "status": "number_mismatch",
+        "issue": "Algorithm phase 6: \"one of four cases\", five listed",
+        "fix": "\"five\""
+      },
+      {
+        "id": "Y09",
+        "status": "typography",
+        "issue": "`event\\'s` prints an accented s",
+        "fix": "`event's`"
+      }
+    ],
+    "table_entries_recomputed_by_script": 517,
+    "number_mismatches": 0
+  },
+  "post_fix_hashes": {
+    "main.tex": "sha256:b5b662d9799f33958b4e4cbaef7c6cf532587f848a137b8e76dd5dc7cd58af4e"
+  },
+  "independent": false,
+  "after_run13_self_check": {
+    "date": "2026-12-25",
+    "independent": false,
+    "main.tex": "sha256:30904cf763a61ad86fb96369378662ad366e6d9a08dd0161c74224bdb428d7cd",
+    "line_endings": "LF",
+    "summary": "Self-check of the text added since run13 (agent pilot, Theorem 6, Fig. 2, shorter body). Table entries recomputed: 469, 0 mismatches. E18 rerun identical. Every proof read again by the same model: no theorem fell, six slips corrected. No independent reader."
+  }
+}
