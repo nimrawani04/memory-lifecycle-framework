@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from collections import defaultdict
+from collections import Counter, defaultdict
 import math
 import re
 from typing import Callable, Iterable, Sequence
@@ -495,13 +495,17 @@ class MemoryLifecycleEngine:
         """A trusted statement grades the untrusted channels that spoke on its topic: those that asserted another value,
         in a pending report or in a belief they alone produced, lose weight; those that agreed regain it."""
         topic, stated = statement.claim.topic_key, statement.claim.proposition_key
-        refuted: set[str] = set()
         confirmed: set[str] = set()
+        pending: Counter[tuple[str, str]] = Counter()
         for episode in self.active_episodes:
             if (episode.claim is not None and episode.claim.topic_key == topic and self._weight(episode) <= 1.0
                     and episode.experience_id not in self._graded):
                 self._graded.add(episode.experience_id)
-                (confirmed if episode.claim.proposition_key == stated else refuted).add(episode.source)
+                if episode.claim.proposition_key == stated:
+                    confirmed.add(episode.source)
+                else:
+                    pending[episode.source, episode.claim.proposition_key] += 1
+        refuted = {source for (source, _), n in pending.items() if n >= self.config.trust_min_reports}
         for belief in self.active_beliefs:
             if belief.claim is not None and belief.claim.topic_key == topic and belief.belief_id in self._channel_beliefs:
                 sources = self._channel_beliefs.pop(belief.belief_id)
@@ -650,7 +654,7 @@ class MemoryLifecycleEngine:
             belief = Belief(
                 belief_id=str(uuid.uuid4()),
                 content=content,
-                # The gated score H, so Lemma 1 (confidence > theta_doubt) holds.
+                # The gated score H, so the paper's Lemma 3 (confidence > theta_doubt) holds.
                 confidence=math.tanh(self.config.crystal_scale * score) * transition.overall,
                 created_at=self.clock,
                 last_updated=self.clock,

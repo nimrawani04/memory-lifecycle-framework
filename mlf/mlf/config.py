@@ -24,8 +24,8 @@ class MLFConfig:
     sigma_conflict: float = 0.70
     sigma_cluster: float = 0.70
     # A zero default preserves exact-repeat crystallization for existing
-    # deterministic embedders. Deployments can set this to the paper's
-    # recommended 0.05 to reject tightly concentrated paraphrase floods.
+    # deterministic embedders. A positive floor rejects tightly concentrated
+    # paraphrase floods, but must be calibrated for the embedding model.
     theta_variance_floor: float = 0.0
     theta_salience_floor: float = 0.20
     # A claim cluster crystallizes only if its value holds more than this share
@@ -46,6 +46,9 @@ class MLFConfig:
     # value on its topic by trust_penalty, and of every one that agreed by trust_reward, up to its configured weight.
     trust_penalty: float = 1.0
     trust_reward: float = 1.0
+    # E7d: pending reports refute their channel only for a value it reported at least this often on the topic, one it
+    # could have had adopted (a report misfiled under another topic then refutes no one). Adopted beliefs always count.
+    trust_min_reports: int = 1
     crystal_scale: float = 2.0
     eta_skeptic: float = 0.12
     eta_passive: float = 0.001
@@ -66,7 +69,7 @@ class MLFConfig:
 
     @property
     def coupling_limit(self) -> float:
-        """Lowest possible confidence of an accepted belief (paper Lemma 1)."""
+        """Lowest possible confidence of an accepted belief (paper Lemma 3)."""
 
         return self.theta_faithful * math.tanh(self.crystal_scale * self.theta_crystal)
 
@@ -98,6 +101,8 @@ class MLFConfig:
             raise ValueError("corroboration_gain and consistency_power must be non-negative")
         if not (0.0 < self.trust_penalty <= 1.0 and self.trust_reward >= 1.0):
             raise ValueError("trust_penalty must be in (0, 1] and trust_reward at least 1")
+        if self.trust_min_reports < 1:
+            raise ValueError("trust_min_reports must be at least 1")
 
         if not 0.0 <= self.rho_dominance < 1.0:
             raise ValueError("rho_dominance must be in [0, 1)")

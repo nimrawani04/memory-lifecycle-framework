@@ -205,6 +205,26 @@ class MLFEngineTests(unittest.TestCase):
             say("R", "Lisbon", "user")
         self.assertAlmostEqual(engine._source_weights["y"], 0.5)
 
+    def test_trust_min_reports_spares_a_stray_report_but_not_a_flood(self):
+        engine = self.make_engine(source_weights=(("user", 2.0),), eta_skeptic=0.12, max_active_episodes=1000,
+                                  max_active_beliefs=100, trust_penalty=0.5, trust_min_reports=10)
+
+        def say(subject, value, source, times=1):
+            for _ in range(times):
+                engine.ingest(Experience(f"{subject} lives in {value}.", 1.0, Claim(
+                    subject, "lives in {o}", value, valid_from=engine.clock + 1), source=source, user_id=engine.user_id))
+
+        say("S", "Lisbon", "user")
+        say("S", "Porto", "h", 9)  # below the threshold: a misfiled report or two refute no one
+        say("S", "Lisbon", "user")
+        self.assertEqual(engine._source_weights.get("h", 1.0), 1.0)
+        say("T", "Lisbon", "user")
+        say("T", "Porto", "x", 10)
+        say("T", "Lisbon", "user")
+        self.assertAlmostEqual(engine._source_weights["x"], 0.5)
+        with self.assertRaises(ValueError):
+            MLFConfig(trust_min_reports=0)
+
     def test_one_trusted_correction_undoes_an_adopted_flood(self):
         # The flood outlasts the switch, so a report is still pending when the trusted source corrects it; the
         # dominance gate weighs it by source weight, so it no longer ties the trusted statement.
