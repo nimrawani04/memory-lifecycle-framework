@@ -52,7 +52,7 @@ class Ollama:
         self.db.commit()
         return result
 
-    def chat(self, prompt: str, *, json_mode: bool = False, num_ctx: int = 8192) -> str:
+    def chat(self, prompt: str, *, json_mode: bool = False, num_ctx: int = 8192, num_predict: int | None = None) -> str:
         payload = {
             "model": self.chat_model,
             "messages": [{"role": "user", "content": prompt}],
@@ -61,6 +61,8 @@ class Ollama:
         }
         if json_mode:
             payload["format"] = "json"
+        if num_predict:  # only when asked, so earlier cache keys stay the same
+            payload["options"]["num_predict"] = num_predict
         return self._post("/api/chat", payload)["message"]["content"]
 
     def embed(self, text: str) -> tuple[float, ...]:
