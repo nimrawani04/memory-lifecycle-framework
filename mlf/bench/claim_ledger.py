@@ -16,7 +16,9 @@ NUMBER = re.compile(r"(?<![\w.])(\d+\.\d+|\d{1,3}(?:,\d{3})+|\d{2,})(?![\w.]?\d)
 STRIP = re.compile(r"\\(?:cite|ref|label|eqref|includegraphics|texttt|url|bibitem)\*?(?:\[[^\]]*\])?\{[^}]*\}")
 # Numbers checked by hand: token -> source. Filled in after each manual pass.
 MANUAL: dict[str, str] = {
-    "1.15": "layout (array stretch)",
+    "1.15": "layout (array stretch)", "1.17": "layout (pgfplots version)", "52514": "layout (a colour)",
+    "0,300": "plot coordinates of eps (3000 - x)", "2,999": "results/ask_less.md (2998.6)",
+    "1,700": "recounted: results/e7d against results/e7b, 1,700 of 1,700 rows hold the same value",
     "0.686": "derived: 1 - 0.9^11",
     "644": "results/theory_checks.txt (643.7)", "1.67": "derived: 1/rho, rho = 0.6", "0.68": "derived: sigma sqrt(3)/rho", "557.7": "results/theory_checks.txt (viii)",
     "0.35": "mlf/config.py default", "0.15": "mlf/config.py default",
@@ -32,6 +34,9 @@ MANUAL: dict[str, str] = {
     "0.244": "derived: 0.964 - 6 * 0.12",
     "0.448": "derived: 0.964 * 0.88^6",
     "0.045": "derived: 0.05 / 1.1",
+    "0.73": "derived: mean of rate_matched answers 0.57 (live) and 0.88 (changes), results/e15/summary.md",
+    "260": "derived: 557.7 adopted vs 299 matching (main.tex, App. adaptive), rounded",
+    **{n: "CAPTURE, arXiv:2609.02265 (cited, not ours)" for n in ("43.6", "11.5", "24.7", "22.1", "7.8")},
 }
 FLOAT = re.compile(r"-?\d+\.\d+")
 
