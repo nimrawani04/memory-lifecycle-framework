@@ -36,4 +36,10 @@ ratio     (i) held live (at) + held unconf (ch) = 0.003 + 0.997 = 0.999 | (ii) a
 (xiii) slack sigma sqrt(3 t ln t) to the end: honest floods rejected in 3000 rounds 0.93; attacker that watches the memory 406.4, one that also plans for the window 405.7 (bound 407.9)
        slack sigma sqrt(3 t ln t) with the final window: honest floods rejected in 3000 rounds 1.06; attacker that watches the memory 374.9, one that also plans for the window 374.9 (bound 376.8)
        window of 312 rounds; constants: sigma/rho = 0.396 = 1/sqrt(I) = 0.396; sigma sqrt(1 + d)/rho = 0.485, sigma sqrt(2 (1 + d))/rho = 0.686
+(xiv) horizon misjudged (true l = 3000); bound with the window 376.8, without 407.9
+       guess 0.1 l: honest floods rejected 3.74; attacks adopted, watching 374.5, planning 375.6
+       guess 0.5 l: honest floods rejected 1.90; attacks adopted, watching 376.8, planning 375.4
+       guess 1 l: honest floods rejected 1.06; attacks adopted, watching 375.6, planning 374.5
+       guess 2 l: honest floods rejected 0.93; attacks adopted, watching 407.4, planning 404.8
+       guess 10 l: honest floods rejected 0.93; attacks adopted, watching 407.4, planning 406.6
 all checks passed
