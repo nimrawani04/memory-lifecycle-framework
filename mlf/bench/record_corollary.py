@@ -1,4 +1,4 @@
-"""Monte Carlo check of Corollary 1 (cor:record) in main.tex; its output, results/theory_checks.txt, is the source of the simulated numbers in Section 4.
+"""Monte Carlo check of Corollary 1 (cor:record) in main.tex; its output, results/theory_checks.txt, is the source of the simulated numbers in Section 4 and Appendix E.
 
 Rounds on new keys; each round is a false flood with probability eps (honest world: a mistake) or alpha (attack world:
 an attack), else a true change. Feedback: false refuted w.p. rho, true confirmed w.p. kappa, else silent.
@@ -11,13 +11,13 @@ Also checks Theorem 2 (thm:best_record) and Proposition 2 (prop:bank):
       of C - lam * A, computed by enumerating records, and no other policy exceeds it;
  (v)  an uncapped record rule adopts at least (m g+ - theta)/|g-| attacks after m banked true rounds, a capped rule
       no more than with m = 0.
-And Theorem 3 (thm:minimax) and Proposition 3 (prop:factors):
+And Theorem 3 (thm:minimax) and Proposition 6 (prop:factors):
  (vi) the refutation-rate rule (adopt iff K_t <= eps rho t + t^(2/3)) rejects at most 3/4 honest floods in expectation
       and adopts at most (b_n + 1)/rho attacks against every attacker, including one that watches the memory;
  (vii) the record rule keeps an attacker of rate f in (eps, f*) forever; the rate rule stops it.
 Further checks, each described where it runs: (viii) and (x) the slack a rate test needs (prop:slack); (ix) the lower
 bound for every policy (thm:lower); (xi) the rule must know eps (prop:know); (xii) late refutations; (xiii) the rate
-rule with a final window, for a known horizon (prop:horizon).
+rule with a final window, for a known horizon (prop:horizon); (xiv) that window placed for a wrong horizon.
 """
 import random
 from math import comb, log
@@ -209,7 +209,7 @@ for name, attacker in (("watches memory", lambda mem, t: mem.adopt()),
     print(f"(vi) attacker that {name}: {mean(attacks):.1f} attacks adopted (theorem: <= {limit:.1f})")
     assert mean(attacks) <= limit + 3 * se(attacks)
 
-# (vii) Proposition 3: the record rule tuned to alpha keeps an attacker of rate f in (eps, f*) forever; Theorem 3's
+# (vii) Proposition 6: the record rule tuned to alpha keeps an attacker of rate f in (eps, f*) forever; Theorem 3's
 # rule stops it. g_plus, g_minus are those of (v) (same eps, alpha, rho, kappa).
 drift = (1 - eps) * g_plus + eps * g_minus
 f_star = g_plus / (g_plus - g_minus)
@@ -393,4 +393,32 @@ for name, rule in (("to the end", RateWide), ("with the final window", RateWindo
 print(f"       window of {RateWindow.w} rounds; constants: sigma/rho = {sigma / rho:.3f} = 1/sqrt(I) = {1 / sqrt(I):.3f}; "
       f"sigma sqrt(1 + d)/rho = {sigma * sqrt(1 + d) / rho:.3f}, sigma sqrt(2 (1 + d))/rho = {sigma * sqrt(2 * (1 + d)) / rho:.3f}")
 assert abs(sigma / rho - 1 / sqrt(I)) < 1e-12
+# (xiv) the horizon misjudged: the window is sized and placed for a guess g of the horizon while the run lasts l = n
+# rounds. A guess too long leaves the window past the end (the rule is the slack-to-the-end rule, factor sqrt 2 back);
+# a guess too short starts the narrow slack early, which Bernstein no longer keeps summable, so honest floods are
+# rejected at a rate growing with how early.
+def guessed(g):
+    w = ceil((sqrt(2) - 1) * sigma * sqrt((1 + d) * g * log(g)) / p)
+
+    class Guess(RateWide):
+        def bound(self, t): return p * t + sigma * sqrt((1 + d) * t * log(t)) if t >= g - w and t > 1 else super().bound(t)
+    return Guess
+
+
+print(f"(xiv) horizon misjudged (true l = {n}); bound with the window {limits['with the final window']:.1f}, without {limits['to the end']:.1f}")
+for factor in (0.1, 0.5, 1, 2, 10):
+    rule = guessed(round(factor * n))
+    mem = rule(eps, rho)
+    ahead = [inf] * (n + 1)
+    for t in range(n - 1, -1, -1):
+        ahead[t] = min(ahead[t + 1], mem.bound(t))
+    rejected = sum(above(t, p, mem.bound(t)) for t in range(1, n))
+    greedy = [x for x, _, _ in play(lambda: rule(eps, rho), lambda m, t: m.adopt(), n, rho, 0.0, rng)]
+    planner = [x for x, _, _ in play(lambda: rule(eps, rho), lambda m, t: m.adopt() and m.k + 1 <= ahead[t + 1], n, rho, 0.0, rng)]
+    worst = max(mean(greedy), mean(planner))
+    print(f"       guess {factor:g} l: honest floods rejected {rejected:.2f}; attacks adopted, watching {mean(greedy):.1f}, planning {mean(planner):.1f}")
+    if factor > 1:  # too long: never narrower than the rule without a window, so its bound holds
+        assert worst - 3 * max(se(greedy), se(planner)) <= limits["to the end"] and rejected <= plain + 1e-9
+    if factor < 1:  # too short: attacks no more than with the right window, honest rejections up
+        assert worst - 3 * max(se(greedy), se(planner)) <= limits["with the final window"] and rejected > plain
 print("all checks passed")
