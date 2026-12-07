@@ -1,0 +1,15 @@
+{
+  "id": "miladajazbhat/mlf-e16-mem0-guard",
+  "title": "MLF E16 Mem0 guard",
+  "code_file": "mlf_e16_guard.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_internet": "true",
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
