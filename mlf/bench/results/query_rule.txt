@@ -1,0 +1,9 @@
+eps=0.1, rho=0.6, 3000 rounds, 400 trials
+q=0.00: watching attacker 559.3 (s.e. 1.0) attacks adopted (bound 560.0); matching attacker 300.4 (identity 299.9); honest true floods rejected 0.09 (bound 0.58); first order (1-q) eps l = 300
+q=0.25: watching attacker 392.5 (s.e. 0.9) attacks adopted (bound 392.1); matching attacker 225.1 (identity 224.8); honest true floods rejected 0.05 (bound 0.44); first order (1-q) eps l = 225
+q=0.50: watching attacker 247.6 (s.e. 0.7) attacks adopted (bound 247.5); matching attacker 150.9 (identity 150.3); honest true floods rejected 0.04 (bound 0.29); first order (1-q) eps l = 150
+noisy answers
+eta=0.10 q=0.25: watching 418.9 (s.e. 1.0), always 4.9, bound 483.8; matching 233.1 (identity 232.4); honest true floods rejected 66.9 (bound 68.1); first order (1-q(1-eta)) eps l = 233
+eta=0.10 q=0.50: watching 286.8 (s.e. 1.0), always 2.8, bound 330.6; matching 166.1 (identity 164.8); honest true floods rejected 135.7 (bound 135.6); first order (1-q(1-eta)) eps l = 165
+eta=0.25 q=0.25: watching 464.8 (s.e. 1.4), always 7.6, bound 541.6; matching 243.5 (identity 243.7); honest true floods rejected 169.0 (bound 169.3); first order (1-q(1-eta)) eps l = 244
+eta=0.25 q=0.50: watching 363.5 (s.e. 1.4), always 7.5, bound 427.0; matching 187.4 (identity 187.6); honest true floods rejected 336.7 (bound 338.1); first order (1-q(1-eta)) eps l = 188
