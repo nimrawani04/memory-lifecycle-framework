@@ -1,0 +1,15 @@
+{
+  "id": "miladajazbhat/mlf-e20-agent-audit",
+  "title": "MLF E20 Agent Audit",
+  "code_file": "mlf_e20.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_internet": "true",
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
