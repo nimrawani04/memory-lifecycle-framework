@@ -1,0 +1,1 @@
+ERROR: Codex usage limit hit after ~119k tokens (resets 1:38 PM 2026-11-30). No audit report produced. Input main.tex sha256 4d86f11de7517a2e5ee50fceb403177b6b65fd9e387f08ecb9bc008f6c2d473d (commit 5f4ce58).
