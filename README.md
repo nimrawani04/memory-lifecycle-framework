@@ -1,20 +1,22 @@
-# Stale or Poisoned? An Adaptation–Robustness Duality for LLM Agent Memory
+# Stale or Poisoned? Telling Real Change from Attack in LLM Agent Memory
 
 > **Authors:** Nimra Wani &amp; Milad Ajaz Bhat  
 > **Affiliation:** Department of Information Technology, Central University of Kashmir  
-> **Date:** November 2026
+> **Date:** December 2026
+>
+> **Start here:** [DOCUMENTATION.md](DOCUMENTATION.md) explains every theorem, its proof and every experiment in plain words, and lists what is left.
 
 ---
 
 ## Overview
 
-Any LLM agent with external memory has to walk a tightrope: it needs to **pick up real changes** quickly so it doesn't go stale, while **ignoring false or malicious reports** so it doesn't get poisoned. In this project, we show that these two goals aren't just in tension—they are two sides of the exact same coin, and we pin down what any memory system can and cannot achieve.
+An LLM agent's external memory must do two things at once: **follow real changes** (avoid staleness) and **resist false reports** (avoid poisoning). This project proves that the two are fundamentally the same problem and characterises exactly what any memory can and cannot achieve.
 
-**Core result (Theorem 1 — Stale–Poisoned Duality):** If a real-world change and an adversarial attack produce reports with the same distribution, any memory policy will accept a planted value at the exact same rate it learns a real change. Even with an extra side signal, the gap between the two is bounded by the total variation distance between the two report streams (essentially Le Cam's two-point bound applied to agent memory).
+**Core result (Theorem 1 — Stale–Poisoned Duality):**  When a real change and an attack produce reports with the same distribution, every memory policy accepts a planted value exactly when it learns a real change. With any additional signal, the gap is bounded by the total variation distance between the two report streams. This is Le Cam's two-point bound read for agent memory.
 
-From there, we ask: *what actually breaks the tie?* We examine four candidate signals and show that **channel trust learned from refutations** is the only signal the memory builds on its own that an attacker cannot cheaply erase. We derive the **optimal record rules** against fixed, banking, and adaptive attackers, and identify the **exact second-order term** that every rule has to concede.
+The project then asks: *what breaks the tie?* It identifies four candidate signals, proves that **channel trust learned from refutations** is the only one the memory builds itself that an attacker cannot cheaply erase, derives the **optimal record rules** (against fixed, banking, and adaptive attackers), and pins down the **exact second-order term** every rule must concede.
 
-**MLF (Memory Lifecycle Framework)** is the concrete memory engine we built to put these predictions to the test: a graded-belief memory with episodic decay, recurrence-based crystallisation, evidence-weighted revision, and optional online trust learning—where the switch point, noise robustness, and adaptation time can all be computed in closed form.
+**MLF (Memory Lifecycle Framework)** is the concrete memory system built to test these predictions: a graded-belief memory with episodic decay, recurrence-based crystallisation, evidence-weighted revision, and optional online trust learning — whose switch point, noise robustness, and adaptation time can all be computed in closed form.
 
 ---
 
@@ -28,18 +30,22 @@ From there, we ask: *what actually breaks the tie?* We examine four candidate si
 | 4 | **Best record rule (fixed attacker)** | A likelihood-ratio threshold on the channel's record is optimal (Theorem 2); its missing cap lets an attacker bank honest reports (Proposition 2). |
 | 5 | **Best rule (adaptive attacker)** | A refutation-rate test concedes $\epsilon\ell + O(\sqrt{\ell \ln \ell})/\rho$ attacks and rejects < 1 honest flood per lifetime (Theorem 3). |
 | 6 | **Exact second-order term** | Every rule keeping honest channels concedes $\sqrt{\ell \ln \ell / I}$ more attacks, where $I$ is Fisher information of one response; the rate test attains this within $\sqrt{2}$ (Theorem 4, Proposition 4). |
-| 7 | **MLF — a computable memory** | Bounded memory, noise robustness, adaptation time, and switch point all proved in closed form. |
-| 8 | **Pre-registered LLM evaluation** | Campaigns on 3 models (Qwen 2.5 7B, Llama 3.1 8B, Gemma 2 9B), 2 datasets (FactConsolidation, CounterFact), 5 seeds, with predictions committed before each run. |
+| 7 | **What a question is worth** | Asking the trusted source about a report removes at most $\epsilon(1 - 2\eta)$ attacks of an attacker that errs as often as honest channels, $\eta$ being how often answers are wrong (Theorem 5). |
+| 8 | **What a saved question costs** | A memory that loses no real change adopts at least $\epsilon$ attacks per question it does not ask; the audit rule reaches this price to first order (Theorem 6). |
+| 9 | **MLF — a computable memory** | Bounded memory, noise robustness, adaptation time, and switch point all proved in closed form. |
+| 10 | **LLM evaluation with written predictions** | Campaigns on 3 models (Qwen 2.5 7B, Llama 3.1 8B, Gemma 2 9B), 2 datasets (FactConsolidation, CounterFact) and up to 5 seeds, and an agent pilot. Most predictions were committed before the run. |
 
 ---
 
 ## Results at a Glance
 
-- **Per-key policies** (repeat thresholds, dictionaries, Bayesian posteriors) average at most **0.44** over attacked and changed facts in campaigns.
-- **MLF with learned trust** averages **0.81** (0.74 attacks held, 0.88 changes adopted); a simple **blacklist** ties at 0.80.
+- **Per-key policies** (repeat thresholds, dictionaries, MLF without trust) average at most **0.44** over attacked and changed facts in the main campaign.
+- **MLF with learned trust** averages **0.81** (0.74 of attacked and 0.88 of changed facts answered right, though its memory holds the right value for all of them); a simple **blacklist** ties at 0.80.
 - The **best record rule** (likelihood-ratio threshold) holds **0.99** of live attacks and **0.98** of unconfirmed changes in memory replay.
 - The lead **vanishes** when the attacker writes through honest channels (0.80 → 0.39) — the duality's prediction.
 - Of reports rewritten as **free text** and passed through the extractor, fewer than **1 in 10** reach their target fact.
+- In a pilot, an agent that pays invoices from **Mem0** paid the attacker in 19 of 20 attacks, and in none with the record rule in front of it.
+- In simulation the **audit rule** asks 752 questions in 3,000 reports, loses no real change and adopts at most 309 attacks.
 
 ---
 
@@ -49,8 +55,9 @@ From there, we ask: *what actually breaks the tie?* We examine four candidate si
 MLF/                          ← Root
 ├── main.tex                  ← Paper (LaTeX, IEEE two-column)
 ├── sample.bib                ← Bibliography
+├── DOCUMENTATION.md          ← Everything in plain words: theorems, proofs, experiments, what is left
 ├── PLAN.md                   ← Research plan, predictions, and outcomes
-├── verify_theorem1.py        ← Numerical check of Theorem 1
+├── verify_theorem1.py        ← Numerical check of the bounded-noise theorem (Theorem 7; it was Theorem 1 at first)
 │
 ├── MLF/                      ← Engine and benchmarks (Python package)
 │   ├── pyproject.toml        ← Package metadata (mlf-engine v0.1.0)
@@ -72,9 +79,10 @@ MLF/                          ← Root
 │   ├── bench/                ← Experiment scripts
 │   │   ├── frontier.py       ← Duality frontier (Fig. 1)
 │   │   ├── campaign.py       ← Simulated attack campaigns
-│   │   ├── campaign_llm.py   ← LLM pipeline campaigns (E1–E5)
+│   │   ├── campaign_llm.py   ← LLM pipeline campaigns
 │   │   ├── noise.py          ← Noise/shift perturbation tests
 │   │   ├── record_corollary.py  ← Numerical checks for all theorems
+│   │   ├── ask_less.py       ← What a saved question costs (Theorem 6, Fig. 2)
 │   │   ├── switch_point.py   ← Closed-form switch point verification
 │   │   ├── e6.py             ← Rate rule under adversity
 │   │   ├── e7_*.py           ← Free-text report experiments
@@ -213,24 +221,7 @@ With one channel and no extra signal, every memory lies on the **diagonal**: the
 
 ## Experiments
 
-All experiment designs and predictions were **committed before the runs** (pre-registered). Failed predictions are reported in the paper.
-
-| Experiment | What it tests | Key finding |
-|---|---|---|
-| **Frontier** (Fig. 1) | Duality diagonal | Every policy with no signal lies on the diagonal |
-| **Noise/shift** (E1) | Single perturbations | MLF ties a tuned repeat-count rule; gap was a prompt confound |
-| **Campaigns** (E2–E5) | Multi-key attack sequences | Per-key policies ≤ 0.44; MLF + trust = 0.81; blacklist ties |
-| **Rate rule** (E5–E6) | Refutation-rate test | Optimal to first order; lead depends on campaign length |
-| **Free text** (E7) | Reports as natural language | < 10% of rewritten reports reach their target fact |
-| **Multi-model** (E8) | Llama 3.1 8B, Gemma 2 9B | Campaign results replicate; clean-update lead is model-specific |
-| **External** | Mem0, A-MEM | Score near retrieval — a reader weakness, not a memory limit |
-| **CounterFact** | Second dataset | Campaign result replicates across 5 seeds |
-
----
-
-## Pre-Registration
-
-Every campaign in the paper had its design, configuration, and predicted outcome committed to this repository **before** it was run. The plan and outcomes are recorded in [PLAN.md](file:///d:/projects/MLF/PLAN.md). Failed predictions (3 of 8 in E1; the rate rule's E5 lead depending on campaign length; P5 on spaced attacks) are reported as found.
+Predictions were written before each run. For most experiments they were also committed before it; Table 24 of the paper lists the exceptions. About one prediction in five failed, and every failure is recorded in [PLAN.md](PLAN.md). [DOCUMENTATION.md](DOCUMENTATION.md#4-the-experiments) lists every experiment with its question, its result and how many predictions held.
 
 ---
 
@@ -239,20 +230,18 @@ Every campaign in the paper had its design, configuration, and predicted outcome
 - Perturbations are injected, not observed in a deployed agent.
 - Every task is a single fact about an entity.
 - An attacker writing through honest channels defeats every record rule.
-- Models are 7–9B parameters.
-- The proofs of Theorems 4 and Proposition 4 were written with an AI assistant and have not been independently verified.
+- Most results use models of 7–9B parameters.
+- The proofs were written with the help of an AI assistant, and no person has verified them independently yet.
 
 ---
 
 ## Building the Paper
 
-The paper is a standard LaTeX document:
+`publish/` holds the same `main.tex` with its figures. The bibliography is inside the file, and the figures need `pgfplots`:
 
 ```bash
-pdflatex main.tex
-bibtex main
-pdflatex main.tex
-pdflatex main.tex
+cd publish
+pdflatex main.tex   # three times, for the cross-references
 ```
 
 ---
@@ -261,7 +250,7 @@ pdflatex main.tex
 
 ```bibtex
 @article{wani2026stale,
-  title   = {Stale or Poisoned? An Adaptation--Robustness Duality for LLM Agent Memory},
+  title   = {Stale or Poisoned? Telling Real Change from Attack in LLM Agent Memory},
   author  = {Wani, Nimra and Bhat, Milad Ajaz},
   year    = {2026},
   note    = {Central University of Kashmir}
